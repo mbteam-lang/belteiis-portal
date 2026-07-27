@@ -6,7 +6,7 @@ export default function EslTuition() {
     usePageTitle('ភាសាអង់គ្លេសទូទៅ', 'ESL Program');
     const { t } = useTranslation();
     return (
-        <section className='md:w-11/12 w-full m-auto md:px-5 px-0 mt-10'>
+        <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
             <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center'>
                 <h1 className='text-white text-center font-bold'>{t('header.tuition_fee')}</h1>
             </div>
@@ -236,7 +236,7 @@ export default function EslTuition() {
                 </tbody>
             </table>
             <h1 className='md:text-lg text-xs font-bold text-blue-800 text-center mt-5'>{t('contents.tuitions.txt_foot')}</h1>
-            <div className='h-10'></div>
+            <div className='h-5'></div>
         </section>
     )
 }

@@ -11,7 +11,7 @@ export default function Ged() {
     const navigate = useNavigate();
     const { t } = useTranslation();
     return (
-        <section className='w-11/12 m-auto md:px-5 px-0'>
+        <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
             <div className="rounded-lg shadow-md p-6 mb-6">
                 {gedMenu.map((item, index) => (
                     <div className="space-y-4" key={index}>

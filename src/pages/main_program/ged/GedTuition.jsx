@@ -6,10 +6,11 @@ export default function GedTuition() {
     usePageTitle('ចំណេះទូទៅ', 'General Education');
     const { t } = useTranslation();
     return (
-        <section className='md:w-11/12 w-full m-auto md:px-5 px-0 mt-10'>
+        <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
             <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center'>
                 <h1 className='text-white text-center font-bold'>{t('header.tuition_fee')}</h1>
             </div>
+            <br />
             {/* Advanced */}
             <h1 className='text-[#086BB6] md:text-lg text-sm'>{t('contents.tuitions.advanced')}</h1>
             <table className="table-auto border-collapse border">
@@ -38,6 +39,7 @@ export default function GedTuition() {
                     </tr>
                 </tfoot>
             </table>
+            <br />
             {/* Elementary */}
             <h1 className='text-[#086BB6] md:text-lg text-sm'>{t('contents.tuitions.elementary')}</h1>
             <table className="table-auto border-collapse border">
@@ -98,6 +100,7 @@ export default function GedTuition() {
                     </tr>
                 </tfoot>
             </table>
+            <br />
             {/* Junior */}
             <h1 className='text-[#086BB6] md:text-lg text-sm'>{t('contents.tuitions.junior')}</h1>
             <table className="table-auto border-collapse border">
@@ -158,8 +161,7 @@ export default function GedTuition() {
                     </tr>
                 </tfoot>
             </table>
-            <hr className='border-t-2 border-gray-600' />
-
+            <br />
             <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center'>
                 <h1 className='text-white text-center font-bold'>{t('contents.sub_program.dayandtime')}</h1>
             </div> 
@@ -189,8 +191,9 @@ export default function GedTuition() {
                     </tr>
                 </tfoot>
             </table>
+            <br />
             <h1 className='md:text-lg text-xs font-bold text-blue-800 text-center'>{t('contents.tuitions.txt_foot')}</h1>
-            <div className='h-10'></div>
+            <div className='h-5'></div>
         </section>
     )
 }

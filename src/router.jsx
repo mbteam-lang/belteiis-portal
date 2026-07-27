@@ -1,7 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import App from '@/App.jsx';
-import NotFound from '@/components/sections/NotFound.jsx';
+import NotFound from '@/pages/NotFound.jsx';
 import Home from '@/pages/home/Home.jsx';
 import Ged from '@/pages/main_program/ged/Ged.jsx';
 import GedDetail from '@/pages/main_program/ged/GedDetail.jsx';
@@ -16,7 +16,7 @@ import Ima from '@/pages/main_program/ima/ima.jsx';
 import ImaTuition from '@/pages/main_program/ima/imaTuition.jsx';
 import Itpc from '@/pages/main_program/itpc/itpc.jsx';
 import ItpcTuition from '@/pages/main_program/itpc/itpcTuition.jsx';
-import Condition from '@/pages/condition.jsx';
+import Condition from '@/pages/Condition.jsx';
 
 const AppRouter = () => (
     <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>

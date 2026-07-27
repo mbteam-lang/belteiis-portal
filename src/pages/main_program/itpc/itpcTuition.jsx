@@ -48,7 +48,8 @@ export default function itpcTuition() {
                             <br />5:30 PM - 7:30 PM 
                         </td>
                         <td className="text-center border-2 border-slate-300  md:text-lg text-[9px]">
-                            {t('contents.sub_program.itpc_saturday')} / 2:00 PM - 5:00 PM 
+                            {t('contents.sub_program.itpc_saturday')} 
+                            <br />  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2:00 PM - 5:00 PM 
                             <br />
                             {t('contents.sub_program.itpc_sunday')}</td>
                         <td className="text-center border-2 border-slate-300  md:text-lg text-[9px]">
@@ -59,7 +60,6 @@ export default function itpcTuition() {
                     </tr>
                 </tbody>
             </table>
-            <div className='h-10'></div>
         </section>
     )
 }

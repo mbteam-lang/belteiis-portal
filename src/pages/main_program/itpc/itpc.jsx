@@ -7,6 +7,7 @@ import Cover from '@/assets/images/main_program/test_center/1.jpg';
 import Cover1 from '@/assets/images/main_program/test_center/cover1.jpg';
 import Cover2 from '@/assets/images/main_program/test_center/cover2.jpg';
 import Cetificat from '@/assets/images/main_program/test_center/certificate.png';
+
 export default function Test_Center() {
     usePageTitle('ថ្នាក់ត្រៀមប្រឡងតេស្តអន្តរជាតិ', 'Internation Preparation Courses');
     const { t } = useTranslation();
@@ -33,7 +34,6 @@ export default function Test_Center() {
                 { title: t('contents.sub_program.term_itpc_nov_feb'), color: "bg-[#FFB928] bg-opacity-10" },
             ],
         },
-
     ];
 
     return (

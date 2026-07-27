@@ -4,7 +4,21 @@ import i18n from 'i18next';
 import { initReactI18next }from 'react-i18next';
 import HttpApi from 'i18next-http-backend';
 import LanguageDetector from 'i18next-browser-languagedetector';
-const savedLanguage = localStorage.getItem('language') || 'en';
+import { getLanguage, setLanguage } from '@/utils/languageService';
+
+const params = new URLSearchParams(window.location.search);
+const urlLang = params.get('lang');
+const supported = ['en', 'kh'];
+
+const currentLanguage =
+  supported.includes(urlLang)
+    ? urlLang
+    : getLanguage() || 'en';
+
+// Save only if changed
+if (getLanguage() !== currentLanguage) {
+  setLanguage(currentLanguage);
+}
 
 i18n.use(HttpApi)
     .use(LanguageDetector)
@@ -14,8 +28,8 @@ i18n.use(HttpApi)
         backend: {
             loadPath: '/locales/{{lng}}/{{ns}}.json',
         },
-        lng: savedLanguage,
-        supportedLngs: ['en','kh'],
+        lng: currentLanguage,
+        supportedLngs: supported,
         debug: false,
         returnObjects: true,
         interpolation: {
@@ -24,12 +38,13 @@ i18n.use(HttpApi)
         detection: {
             // Priority
             order: [
+                'querystring',
                 'localStorage',
                 'cookie',
                 'navigator',
                 'htmlTag',
             ],
-            lookupHash: 'lng',
+            lookupQuerystring: 'lang',
             // Save language
             caches: ['localStorage'],
             lookupLocalStorage: 'language',

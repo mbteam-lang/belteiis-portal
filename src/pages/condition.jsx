@@ -1,6 +1,7 @@
 import React from 'react';
 import usePageTitle from '@/utils/usePageTitle'
 import { useTranslation } from 'react-i18next'
+
 export default function Condition() {
     usePageTitle('គោលការណ៍​​ឯកជនភាព', 'Terms and Conditions');
     const { t } = useTranslation();
