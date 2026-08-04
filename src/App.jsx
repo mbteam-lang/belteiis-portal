@@ -60,7 +60,7 @@ export default function App() {
     const isTuitionActive = mainProgramMenu.some(item => currentPath === item.tuition);
 
     return (
-        <div className="min-h-screen w-full bg-gray-100 font-sans text-slate-700 flex flex-col justify-between p-4 lg:p-6 relative">
+        <div className="min-h-screen w-full bg-gradient-to-b from-[#e3f2fd] via-[#f0f4ff] to-[#ffffff]0 font-sans text-slate-700 flex flex-col justify-between p-4 lg:p-6 relative">
 
             {/* Ambient Background Lights */}
             <div className="absolute top-20 left-10 w-32 h-32 bg-blue-300 rounded-full blur-3xl opacity-20 pointer-events-none" />

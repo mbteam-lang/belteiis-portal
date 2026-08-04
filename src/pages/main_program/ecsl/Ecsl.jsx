@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { ecslMenu } from '@/data/ecsl';
 import SchoolIcon from '@mui/icons-material/School';
 import CardList from '@/components/CardList';
+import NotFound from '@/pages/NotFound.jsx';
 
 export default function Ecsl() {
     const navigate = useNavigate();
@@ -43,6 +44,7 @@ export default function Ecsl() {
                     </div>
                 ))}
             </div> */}
+            <NotFound/>
         </section>
     );
 }
