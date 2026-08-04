@@ -26,24 +26,34 @@ export default function CslTuition() {
                 <tbody>
                     <tr className="even:bg-red-200 odd:bg-gray-100">
                         <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 1</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 160</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 300</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 140</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 260</td>
                     </tr>
                     <tr className="even:bg-red-200 odd:bg-gray-100">
                         <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 2</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 160</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 300</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 140</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 260</td>
                     </tr>
                     <tr className="even:bg-red-200 odd:bg-gray-100">
                         <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 3</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 160</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 300</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 140</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 260</td>
                     </tr>
 
                     <tr className="even:bg-red-200 odd:bg-gray-100">
                         <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 4</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 160</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 300</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 150</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 280</td>
+                    </tr>
+                    <tr className="even:bg-red-200 odd:bg-gray-100">
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 5</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 150</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 280</td>
+                    </tr>
+                    <tr className="even:bg-red-200 odd:bg-gray-100">
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 6</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 150</td>
+                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 280</td>
                     </tr>
                 </tbody>
                 <tfoot>
@@ -172,6 +182,7 @@ export default function CslTuition() {
                     </tr>
                 </tfoot>
             </table>
+            {/* Date */}
             <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] mt-5'>
                 <h1 className='text-white text-center font-bold'>{t('contents.sub_program.dayandtime')} 
                     <br /> 授课时间

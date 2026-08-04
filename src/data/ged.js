@@ -27,19 +27,19 @@ export const gedMenu = [
         sub_programs: [
             {
                 title: 'contents.sub_program.sub_ged_1',
-                color: "bg-[#ECFDF5] ",
+                color: "bg-[#5DC761] bg-opacity-30",
                 image: thumbnail1,
                 id: 1
             },
             {
                 title: 'contents.sub_program.sub_ged_2',
-                color: "bg-[#F3E8FF]",
+                color: "bg-[#6777B3] bg-opacity-30",
                 image: thumbnail2,
                 id: 2
             },
             {
                 title: 'contents.sub_program.sub_ged_3',
-                color: "bg-[#FFFBEB]",
+                color: "bg-[#FD706F] bg-opacity-30",
                 image: thumbnail3,
                 id: 3
             }
@@ -58,7 +58,7 @@ export const gedDetails = [
                 title: 'contents.sub_program.sub_ged_1',
                 description: 'contents.sub_program.description1',
                 subjects: [
-                    { title: 'contents.sub_program.sub_khmer', icon: AutoStoriesIcon , color: "bg-[#0181CA] bg-opacity-10" },
+                    { title: 'contents.sub_program.sub_khmer', icon: AutoStoriesIcon, color: "bg-[#0181CA] bg-opacity-10" },
                     { title: 'contents.sub_program.sub_math', icon: CalculateIcon, color: "bg-[#FFB928] bg-opacity-10" },
                     { title: 'contents.sub_program.sub_social', icon: PublicIcon, color: "bg-[#FF3B30] bg-opacity-10" },
                     { title: 'contents.sub_program.sub_practical', icon: ScienceIcon, color: "bg-[#08BFD0] bg-opacity-10" },

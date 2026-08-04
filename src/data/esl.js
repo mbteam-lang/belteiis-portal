@@ -17,19 +17,25 @@ export const eslMenu = [
         sub_programs: [
             {
                 title: 'contents.sub_program.sub_esl_1',
-                color: "bg-[#5DC761] bg-opacity-10",
+                description: 'contents.sub_program.sub_esl_1_desc',
+                theme: 'green',
+                color: "bg-[#5DC761] bg-opacity-30",
                 image: thumbnail1,
                 id: 1
             },
             {
                 title: 'contents.sub_program.sub_esl_2',
-                color: "bg-[#6777B3] bg-opacity-10",
+                description: 'contents.sub_program.sub_esl_2_desc',
+                theme: 'indigo',
+                color: "bg-[#6777B3] bg-opacity-30",
                 image: thumbnail2,
                 id: 2
             },
             {
                 title: 'contents.sub_program.sub_esl_3',
-                color: "bg-[#FD706F] bg-opacity-10",
+                description: 'contents.sub_program.sub_esl_3_desc',
+                theme: 'red',
+                color: "bg-[#FD706F] bg-opacity-30",
                 image: thumbnail3,
                 id: 3
             }

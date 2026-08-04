@@ -6,6 +6,11 @@ export const mainProgramMenu = [
         tuition: '/ged-tuition',
     },
     {
+        titleKey: 'header.main_program.ecsl',
+        link: '/ecsl',
+        tuition: '/ecsl-tuition',
+    },
+    {
         titleKey: 'header.main_program.esl',
         link: '/esl',
         tuition: '/esl-tuition',

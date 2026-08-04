@@ -17,6 +17,9 @@ import ImaTuition from '@/pages/main_program/ima/imaTuition.jsx';
 import Itpc from '@/pages/main_program/itpc/itpc.jsx';
 import ItpcTuition from '@/pages/main_program/itpc/itpcTuition.jsx';
 import Condition from '@/pages/Condition.jsx';
+import Ecsl from './pages/main_program/ecsl/Ecsl';
+import EcslDetail from './pages/main_program/ecsl/EcslDetail';
+import EcslTuition from './pages/main_program/ecsl/EcslTuition';
 
 const AppRouter = () => (
     <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
@@ -29,6 +32,9 @@ const AppRouter = () => (
                 <Route path="esl" element={<Esl />} />
                 <Route path="esl-details/:id" element={<EslDetail />} />
                 <Route path="esl-tuition" element={<EslTuition />} />
+                <Route path="ecsl" element={<Ecsl />} />
+                <Route path="ecsl-details/:id" element={<EcslDetail />} />
+                <Route path="ecsl-tuition" element={<EcslTuition />} />
                 <Route path="csl" element={<Csl />} />
                 <Route path="csl-details/:id" element={<CslDetail />} />
                 <Route path="csl-tuition" element={<CslTuition />} />           
@@ -37,6 +43,7 @@ const AppRouter = () => (
                 <Route path="itpc" element={<Itpc />} />
                 <Route path="itpc-tuition" element={<ItpcTuition />} />
                 <Route path="term_bis" element={<Condition />} />
+                
             </Route>
             <Route path="*" element={<NotFound />} />
         </Routes>

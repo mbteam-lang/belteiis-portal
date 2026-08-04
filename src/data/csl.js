@@ -16,19 +16,19 @@ export const cslMenu = [
         sub_programs: [
             {
                 title: 'contents.sub_program.sub_csl_1',
-                color: "bg-[#5DC761] bg-opacity-10",
+                color: "bg-[#5DC761] bg-opacity-30",
                 image: thumbnail1,
                 id: 1
             },
             {
                 title: 'contents.sub_program.sub_csl_2',
-                color: "bg-[#6777B3] bg-opacity-10",
+                color: "bg-[#6777B3] bg-opacity-30",
                 image: thumbnail2,
                 id: 2
             },
             {
                 title: 'contents.sub_program.sub_csl_3',
-                color: "bg-[#FD706F] bg-opacity-10",
+                color: "bg-[#FD706F] bg-opacity-30",
                 image: thumbnail3,
                 id: 3
             }

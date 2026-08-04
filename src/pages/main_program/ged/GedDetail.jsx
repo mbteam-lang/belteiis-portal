@@ -8,7 +8,7 @@ export default function GedDetail() {
     const { t } = useTranslation();
     return (
         <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
-            {gedDetails.map((mainItem, index) => { 
+            {gedDetails.map((mainItem, index) => {
                 const filteredDetails = mainItem.details.filter(d => d.id === parseInt(id));
                 if (filteredDetails.length === 0) return null;
                 return (
@@ -20,11 +20,11 @@ export default function GedDetail() {
                                     <div className='border-[#0181ca] border-t-4 m-5 text-lg'>
                                         <div className='m-auto flex justify-center items-center mb-5 md:px-0 mt-5'>
                                             <div className='relative w-full' style={{ paddingBottom: '56.25%' }}>
-                                                <iframe 
-                                                    className='absolute top-0 left-0 w-full h-full' 
+                                                <iframe
+                                                    className='absolute top-0 left-0 w-full h-full'
                                                     src={subItem.video}
-                                                    allow="autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                                                    referrerPolicy="strict-origin-when-cross-origin" 
+                                                    allow="autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                                    referrerPolicy="strict-origin-when-cross-origin"
                                                     allowFullScreen>
                                                 </iframe>
                                             </div>

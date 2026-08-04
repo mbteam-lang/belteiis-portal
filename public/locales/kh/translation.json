@@ -5,6 +5,7 @@
     "about": "អំពី",
     "main_program": {
       "program": "កម្មវិធីសិក្សា",
+      "ecsl": "អង់គ្លេស-ចិន",
       "ged": "ចំណេះទូទៅ",
       "esl": "ភាសាអង់គ្លេសទូទៅ",
       "csl": "ភាសាចិនទូទៅ",
@@ -21,11 +22,18 @@
       "sub_ged_2": "មធ្យមសិក្សាបឋមភូមិ (ថ្នាក់ទី៧-៩)",
       "sub_ged_3": "មធ្យមសិក្សាទុតិយភូមិ (ថ្នាក់ទី១០-១២)",
       "sub_esl_1": "ថ្នាក់ត្រៀម (ថ្នាក់ទី១ ភាសាខ្មែរ ឬកម្រិតទី១ ភាសាអង់គ្លេស)",
+      "sub_esl_1_desc": "កម្មវិធីសិក្សាសម្រាប់ថ្នាក់ត្រៀម និងការប្រប្រាក់ពន្ធ",
       "sub_esl_2": "កម្រិតទី ១-៦ (សម្រាប់កុមារ)",
+      "sub_esl_2_desc": "កម្មវិធីសិក្សាសម្រាប់សាលាបឋម ចាប់ពីថ្នាក់ទី ១ ដល់ ៦",
       "sub_esl_3": "កម្រិតទី ៧-១២ (សម្រាប់មនុស្សពេញវ័យ)",
+      "sub_esl_3_desc": "កម្មវិធីសិក្សាសម្រាប់សាលាមធ្យម ចាប់ពីថ្នាក់ទី ៧ ដល់ ១២",
       "sub_csl_1": "ថ្នាក់ត្រៀម",
       "sub_csl_2": "សម្រាប់កុមារ",
       "sub_csl_3": "សម្រាប់មនុស្សពេញវ័យ",
+      "sub_ecsl_1": "១. ថ្នាក់ដំបូង | 幼儿班 1-2 级",
+      "sub_ecsl_2": "២. ថ្នាក់ត្រៀម | 少儿班 1-3 级",
+      "sub_ecsl_3": "៣. ថ្នាក់សម្រាប់កុមារ | 少年班 1-6 级",
+      "sub_ecsl_4": "៤. ថ្នាក់សម្រាប់យុវជន និងមនុស្សពេញវ័យ | 青年及成人班 7-12 级",
       "about_ima": "អំពីកម្មវិធី IMA",
       "outcome": "លទ្ធផលនៃការសិក្សា",
       "term_6": "វគ្គសិក្សាប្រចាំឆ្នាំ (៦វគ្គ)",
@@ -113,7 +121,8 @@
       "advance_b": "Advance B",
       "remark_b": "&#8226; Text Book A + B <br> &#8226; Activate your Thinking Power 5  <br> &#8226; Exercise Book 11 <br> 1- Calculator 2 <br> 2- Dinosaur 4 <br> 3- Donut 2 <br> 4- Octopus 2, <br> 5- Peacock 3 <br> 6- Present 1 <br> 7- Puppy Book 3 <br> 8- Rabbit with Carrot 4 <br> 9- Sandwich 2 <br> 10- X-Mas Tree 4 <br> 11- Drawing Book",
       "grand": "Grand",
-      "remark_grand": "&#8226; Text Book <br> &#8226; Exercise Book 12 <br> 1- Bus Book <br> 2- Clock Book <br> 3- Sheep Book <br> 4- Tennis Book <br> 5- Violin Book <br> 6- Drawing Book "
+      "remark_grand": "&#8226; Text Book <br> &#8226; Exercise Book 12 <br> 1- Bus Book <br> 2- Clock Book <br> 3- Sheep Book <br> 4- Tennis Book <br> 5- Violin Book <br> 6- Drawing Book ",
+      "standardized_levels": "កម្រិតសិក្សាស្តង់ដារ"
     },
     "tuitions": {
       "advanced": "១.មត្តេយ្យកម្រិតខ្ពស់",
@@ -138,7 +147,11 @@
       "day": "ថ្ងៃ",
       "time": "ពេលវេលា",
       "hours": "ម៉ោង",
-      "foot_enrollment": "ទទួលចុះឈ្មោះចូលរៀនជារៀងរាល់ថ្ងៃ!"
+      "foot_enrollment": "ទទួលចុះឈ្មោះចូលរៀនជារៀងរាល់ថ្ងៃ!",
+      "esl": "តម្លៃថ្នាក់ភាសាអង់គ្លេស",
+      "csl": "តម្លៃថ្នាក់ភាសាចិន",
+      "esl_fee": "តម្លៃថ្នាក់ភាសាអង់គ្លេស",
+      "csl_fee": "តម្លៃថ្នាក់ភាសាចិន"
     },
     "condition": {
       "js_title": "លក្ខខណ្ឌសម្រាប់ ប៊ែលធី អាយអេស អេប",

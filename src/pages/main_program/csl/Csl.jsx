@@ -1,18 +1,19 @@
-import React from 'react'
-import { useNavigate } from 'react-router-dom'
-import usePageTitle from '@/utils/usePageTitle'
-import { useTranslation } from 'react-i18next'
-import { cslMenu } from '@/data/csl'
-import SchoolIcon from '@mui/icons-material/School'
-import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos'
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
+import usePageTitle from '@/utils/usePageTitle';
+import { useTranslation } from 'react-i18next';
+import { cslMenu } from '@/data/csl';
+import SchoolIcon from '@mui/icons-material/School';
+import CardList from '@/components/CardList';
 
 export default function Csl() {
     const navigate = useNavigate();
     usePageTitle('ភាសាចិនទូទៅ', 'CSL Program');
     const { t } = useTranslation();
+
     return (
-        <section className='w-11/12 m-auto md:px-5 px-0'>
-            <div className="rounded-lg shadow-md p-6 mb-6">
+        <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
+            <div className=" p-4 md:p-6 mb-6">
                 {cslMenu.map((item, index) => (
                     <div className="space-y-4" key={index}>
                         <div className='flex items-center gap-4 border-b pb-4 mb-4'>
@@ -23,25 +24,25 @@ export default function Csl() {
                                     </div>
                                 </div>
                             </div>
-                            <h2 className="md:text-xl text-lg font-semibold text-[#757575]">{t(item.title)}</h2>
+                            <h2 className="md:text-xl text-lg font-semibold text-gray-700">{t(item.title)}</h2>
                         </div>
-                        {item.sub_programs.map((sub_program) => (
-                            <div key={sub_program.id} className={`p-2 rounded-lg mt-3 ${sub_program.color} flex justify-between items-center cursor-pointer`} 
-                                onClick={() => navigate(`/csl-details/${sub_program.id}`)}>
-                                <div className="flex-shrink-0 w-12 h-16 md:w-20 md:h-28 overflow-hidden rounded-lg mr-4">
-                                    <img src={sub_program.image} alt="Certification Image" className="w-full h-full object-cover object-center " />
-                                </div>
-                                <h3 className="flex-grow md:text-lg text-sm text-[#757575]">
-                                    {t(sub_program.title)}
-                                </h3>
-                                <div className="flex-shrink-0 mr-5">
-                                    <ArrowForwardIosIcon style={{ fontSize: '18px', color: '#757575' }} />
-                                </div>
-                            </div>
-                        ))}
+                        <div className="flex flex-col gap-1">
+                            {item.sub_programs.map((sub_program, idx) => (
+                                <CardList
+                                    key={sub_program.id}
+                                    image={sub_program.image}
+                                    title={t(sub_program.title)}
+                                    description={sub_program.description ? t(sub_program.description) : undefined}
+                                    color={sub_program.color}
+                                    theme={sub_program.theme}
+                                    index={idx}
+                                    onClick={() => navigate(`/csl-details/${sub_program.id}`)}
+                                />
+                            ))}
+                        </div>
                     </div>
                 ))}
             </div>
         </section>
     );
-};
+}
