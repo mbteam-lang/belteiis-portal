@@ -35,7 +35,7 @@ export default function CslDetail() {
                                                 </div>
                                                 {/* Subject */}
                                                 <h1 className='md:text-xl text-lg font-bold mt-4 mb-4 text-[#0181ca]'>❖&nbsp; &nbsp; {t(mainItem.term_title)}</h1>
-                                                <div className='grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-x-4'>
+                                                {/* <div className='grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-x-4'>
                                                     {subItem.terms.map((term, index) => (
                                                         <div key={index} className={`h-auto rounded-md shadow-md  gap-4 py-2 px-3 w-full flex justify-start items-center my-2 ${term.color} border-[#0181ca] border-1`}>
                                                             <div className='relative flex justify-center items-center'>
@@ -48,6 +48,28 @@ export default function CslDetail() {
                                                                 </div>
                                                             </div>
                                                             <h1 className='text-[#0181ca] md:text-lg text-sm'>{t(term.title)}</h1>
+                                                        </div>
+                                                    ))}
+                                                </div> */}
+                                                <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4'>
+                                                    {subItem.terms.map((term, index) => (
+                                                        <div 
+                                                        key={index} 
+                                                        className={`
+                                                            flex items-center gap-3.5 p-3.5 rounded-r-xl rounded-l-md 
+                                                            bg-white border-l-4 border-l-[#0181ca] border-y border-r border-slate-200/60
+                                                            shadow-xs  ${term.color}
+                                                        `}
+                                                        style={{ borderLeftColor: term.borderColor || term.color }}
+                                                        >
+                                                     
+                                                        <div className='flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-lg bg-sky-50 text-[#0181ca]'>
+                                                            <CalendarMonthIcon className="w-5 h-5" />
+                                                        </div>
+
+                                                        <h3 className='text-slate-800 font-medium text-sm md:text-base leading-tight'>
+                                                            {t(term.title)}
+                                                        </h3>
                                                         </div>
                                                     ))}
                                                 </div>
