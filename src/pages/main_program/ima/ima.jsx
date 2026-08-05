@@ -245,7 +245,7 @@ export default function Ima() {
                                                     </span>
                                                     <div className='md:flex w-full gap-5'>
                                                         <div className='w-full'>
-                                                            <div className="bg-white rounded-lg p-4 md:p-6 mb-6 items-center justify-center border border-gray-200">
+                                                            <div className="bg-white rounded-lg  items-center justify-center border border-gray-200">
                                                                 <div className="space-y-4 ">
                                                                     {/* Term Section */}
                                                                     <div className="flex items-center space-x-4 border-b pb-4 mb-4">
@@ -263,7 +263,7 @@ export default function Ima() {
                                                             </div>
                                                         </div>
                                                         <div className='w-full'>
-                                                            <div className="bg-white rounded-lg p-4 md:p-6 mb-6 items-center justify-center border border-gray-200">
+                                                            <div className="bg-white rounded-lg  items-center justify-center border border-gray-200">
                                                                 <div className="space-y-4 ">
                                                                     {/* Term Section */}
                                                                     <div className="flex items-center space-x-4 border-b pb-4 mb-4">

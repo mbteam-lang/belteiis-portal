@@ -6,7 +6,7 @@ import { useTranslation } from "react-i18next";
 export default function NotFound() {
     const { t } = useTranslation();
     return (
-        <div className="min-h-screen bg-gradient-to-b from-[#e3f2fd] via-[#f0f4ff] to-[#ffffff] font-sans text-slate-700 flex flex-col justify-center items-center relative p-6 overflow-hidden">
+        <div className="min-h-screen bg-[#f8f8f8] font-sans text-slate-700 flex flex-col justify-center items-center relative p-6 overflow-hidden">
             <div className="w-48 h-48 md:w-60 md:h-60 transition-all duration-300">
                 <Lottie animationData={noDataAnimation} loop={true} />
             </div>

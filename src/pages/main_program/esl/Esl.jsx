@@ -13,10 +13,10 @@ export default function Esl() {
 
     return (
         <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
-            <div className=" p-4 md:p-6 mb-6">
+            <div className=" ">
                 {eslMenu.map((item, index) => (
                     <div className="space-y-4" key={index}>
-                        <div className='flex items-center gap-4 border-b pb-4 mb-4'>
+                        {/* <div className='flex items-center gap-4 border-b pb-4 mb-4'>
                             <div className='lg:w-14 lg:h-14 w-12 h-12 bg-[#BFE2EA] flex justify-center items-center rounded-full'>
                                 <div className='lg:w-10 lg:h-10 w-8 h-8 bg-[#0181ca] rounded-full flex justify-center items-center'>
                                     <div className='text-white flex justify-center items-center' style={{ width: '20px', height: '20px' }}>
@@ -25,7 +25,7 @@ export default function Esl() {
                                 </div>
                             </div>
                             <h2 className="md:text-xl text-lg font-semibold text-gray-700">{t(item.title)}</h2>
-                        </div>
+                        </div> */}
                         <div className="flex flex-col gap-1">
                             {item.sub_programs.map((sub_program, idx) => (
                                 <CardList

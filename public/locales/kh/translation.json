@@ -97,6 +97,7 @@
       "itpc_sunday": "- អាទិត្យ: 8:00 AM - 11:00 AM",
       "dt_6_12_morning": "ព្រឹក​ : 7:30 AM - 11:00 AM",
       "dt_6_12_afternoon": "រសៀល : 1:30 PM - 5:00 PM",
+      "ecsl_afternoon": "រសៀល : 1:45 PM - 4:45 PM",
       "action_video": "វីដេអូសកម្មភាព",
       "foundation": "Foundation",
       "remark_1": "&#8226; Text Book A + B <br> &#8226; Exercise Book 1 <br> 1- Visual Memory A <br> 2- Visual Memory B <br> 3- Bead Flash Card <br> 4- Feeling of Hands <br> 5- Both Hands Setting <br> 6- First Stage <br> 7- H O & H O <br> 8-Drawing Book ",
@@ -122,7 +123,16 @@
       "remark_b": "&#8226; Text Book A + B <br> &#8226; Activate your Thinking Power 5  <br> &#8226; Exercise Book 11 <br> 1- Calculator 2 <br> 2- Dinosaur 4 <br> 3- Donut 2 <br> 4- Octopus 2, <br> 5- Peacock 3 <br> 6- Present 1 <br> 7- Puppy Book 3 <br> 8- Rabbit with Carrot 4 <br> 9- Sandwich 2 <br> 10- X-Mas Tree 4 <br> 11- Drawing Book",
       "grand": "Grand",
       "remark_grand": "&#8226; Text Book <br> &#8226; Exercise Book 12 <br> 1- Bus Book <br> 2- Clock Book <br> 3- Sheep Book <br> 4- Tennis Book <br> 5- Violin Book <br> 6- Drawing Book ",
-      "standardized_levels": "កម្រិតសិក្សាស្តង់ដារ"
+      "standardized_levels": "កម្រិតសិក្សាស្តង់ដារ",
+      "morning": "ព្រឹក",
+      "afternoon": "រសៀល",
+      "march_september": "មករា - កញ្ញា",
+      "september_march": "កញ្ញា - មករា",
+      "june_december": " ខែមិថុនា - ធ្នូ",
+      "december_june": "ធ្នូ -  ខែមិថុនា",
+      "level": "១ កម្រិត = ១ វគ្គសិក្សា",
+      "months": "៦ ខែ",
+      "hours": "៣៦០ ម៉ោង"
     },
     "tuitions": {
       "advanced": "១.មត្តេយ្យកម្រិតខ្ពស់",
@@ -151,7 +161,10 @@
       "esl": "តម្លៃថ្នាក់ភាសាអង់គ្លេស",
       "csl": "តម្លៃថ្នាក់ភាសាចិន",
       "esl_fee": "តម្លៃថ្នាក់ភាសាអង់គ្លេស",
-      "csl_fee": "តម្លៃថ្នាក់ភាសាចិន"
+      "csl_fee": "តម្លៃថ្នាក់ភាសាចិន",
+      "starter_preschool": "កម្រិតថ្នាក់ដំបូង & កម្រិតថ្នាក់ត្រៀម",
+      "young_learner": "កម្រិតថ្នាក់បឋម",
+      "adult_learner": "កម្រិតថ្នាក់មធ្យម"
     },
     "condition": {
       "js_title": "លក្ខខណ្ឌសម្រាប់ ប៊ែលធី អាយអេស អេប",

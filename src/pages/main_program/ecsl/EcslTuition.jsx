@@ -6,276 +6,318 @@ export default function EcslTuition() {
     usePageTitle('អង់គ្លេស-ចិន', 'ECSL Program');
     const { t } = useTranslation();
 
-    const renderHeader = () => (
-        <thead className="border border-gray-500">
-            <tr>
-                <th rowSpan={3} className="w-1/5 border border-gray-500 text-center text-[#086BB6] bg-white md:text-base text-[11px] sm:text-xs p-1 sm:p-2">
-                    {t('contents.tuitions.levels')}<br />
-                    标准等级
-                </th>
-                <th colSpan={4} className="w-4/5 border border-gray-500 text-center text-[#086BB6] bg-white md:text-base text-[11px] sm:text-xs p-1 sm:p-2">
-                    {t('header.tuition_fee')}<br />
-                    学费
-                </th>
-            </tr>
-            <tr>
-                <th colSpan={2} className="w-2/5 border border-gray-500 text-center text-[#086BB6] bg-white md:text-base text-[11px] sm:text-xs p-1 sm:p-2">
-                    {t('contents.tuitions.3month')}<br /> 三个月
-                </th>
-                <th colSpan={2} className="w-2/5 border border-gray-500 text-center text-[#086BB6] bg-white md:text-base text-[11px] sm:text-xs p-1 sm:p-2">
-                    {t('contents.tuitions.6month')}<br /> 六个月
-                </th>
-            </tr>
-            <tr>
-                <th className="w-1/5 border border-gray-500 text-center text-[#086BB6] bg-[#D9E1F2] md:text-xs text-[10px] p-1 sm:p-1.5">
-                    {t('contents.tuitions.esl')} <br />英文学费
-                </th>
-                <th className="w-1/5 border border-gray-500 text-center text-[#086BB6] bg-[#FCE4D6] md:text-xs text-[10px] p-1 sm:p-1.5">
-                    {t('contents.tuitions.csl')} <br />中文费
-                </th>
-                <th className="w-1/5 border border-gray-500 text-center text-[#086BB6] bg-[#D9E1F2] md:text-xs text-[10px] p-1 sm:p-1.5">
-                    {t('contents.tuitions.esl')} <br /> 英文学费
-                </th>
-                <th className="w-1/5 border border-gray-500 text-center text-[#086BB6] bg-[#FCE4D6] md:text-xs text-[10px] p-1 sm:p-1.5">
-                    {t('contents.tuitions.csl')}<br /> 中文费
-                </th>
-            </tr>
-        </thead>
-    );
-
     return (
         <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
             {/* Header Title */}
-            <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center'>
-                <h1 className='text-white text-center font-bold'>{t('header.tuition_fee')} <br /> 学费</h1>
+            <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center text-center'>
+                <h1 className='text-white text-center font-bold mx-auto'>{t('header.tuition_fee')} <br /> 学费</h1>
             </div>
 
-            {/* 1. Starter 1-2 */}
-            <h1 className='text-[#086BB6] md:text-lg text-sm pb-1 pt-3 mt-2 font-medium'>
-                {t('contents.sub_program.sub_ecsl_1')}
-            </h1>
-            <table className="table-fixed w-full border-collapse border border-gray-500">
-                {renderHeader()}
-                <tbody>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Starter 1</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 120</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 120</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 225</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 225</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Starter 2</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 120</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 120</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 225</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 225</td>
-                    </tr>
-                </tbody>
-            </table>
+            {/* Main Combined Tuition Table */}
+            <div className="overflow-x-auto w-full mt-4">
+                <table className="table-fixed w-full border-collapse border border-gray-500 text-center min-w-[340px]">
+                    <thead>
+                        <tr>
+                            <th colSpan={2} rowSpan={2} className="w-[30%] border border-gray-500 bg-[#FDB913] text-[#002060] font-bold p-1 sm:p-2 text-center align-middle">
+                                <div className="flex flex-col items-center justify-center gap-0.5">
+                                    <div className="text-[11px] sm:text-xs md:text-sm">{t('contents.sub_program.standardized_levels')}</div>
+                                    <div className="text-[10px] sm:text-xs md:text-xs font-simfang">标准等级</div>
+                                </div>
+                            </th>
+                            <th colSpan={2} className="w-[35%] border border-gray-500 bg-[#BDD7EE] text-[#002060] font-bold p-1 sm:p-2 text-xs sm:text-sm md:text-base text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div>{t('contents.tuitions.esl')}</div>
+                                    <div><span className="font-simfang">英文</span></div>
+                                </div>
+                            </th>
+                            <th colSpan={2} className="w-[35%] border border-gray-500 bg-[#FCE4D6] text-[#002060] font-bold p-1 sm:p-2 text-xs sm:text-sm md:text-base text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div>{t('contents.tuitions.csl')}</div>
+                                    <div><span className="font-simfang">中文</span></div>
+                                </div>
+                            </th>
+                        </tr>
+                        <tr>
+                            <th className="w-[17.5%] border border-gray-500 bg-[#BDD7EE] text-[#002060] font-bold p-1 text-[10px] sm:text-xs md:text-sm text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div>{t('contents.tuitions.3month')}</div>
+                                    <div><span className="font-simfang">三个月</span></div>
+                                </div>
+                            </th>
+                            <th className="w-[17.5%] border border-gray-500 bg-[#BDD7EE] text-[#002060] font-bold p-1 text-[10px] sm:text-xs md:text-sm text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div>{t('contents.tuitions.6month')}</div>
+                                    <div><span className="font-simfang">六个月</span></div>
+                                </div>
+                            </th>
+                            <th className="w-[17.5%] border border-gray-500 bg-[#FCE4D6] text-[#002060] font-bold p-1 text-[10px] sm:text-xs md:text-sm text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div>{t('contents.tuitions.3month')}</div>
+                                    <div><span className="font-simfang">三个月</span> </div>
+                                </div>
+                            </th>
+                            <th className="w-[17.5%] border border-gray-500 bg-[#FCE4D6] text-[#002060] font-bold p-1 text-[10px] sm:text-xs md:text-sm text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div>{t('contents.tuitions.6month')}</div>
+                                    <div><span className="font-simfang">六个月</span> </div>
+                                </div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {/* Group 1: Starter & Preschool (8 rows) */}
+                        <tr>
+                            <td rowSpan={8} className="w-[12%] border border-gray-500 bg-white text-[#002060] font-bold text-center align-middle p-1 text-[10px] sm:text-xs">
+                                <div className="[writing-mode:vertical-lr] rotate-180 inline-block leading-tight my-auto">
+                                     <span className="font-simfang">幼儿班及少儿班</span><br />
+                                     {t('contents.tuitions.starter_preschool')}
+                                </div>
+                            </td>
+                            <td className="w-[18%] border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Starter 1</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 120</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 225</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 120</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 225</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Starter 2</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 120</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 225</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 120</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 225</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Pre 1</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 135</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 250</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 135</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 250</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Pre 2</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 135</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 250</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 135</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 250</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Pre 3</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 135</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 250</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 135</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 250</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Pre 4</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 140</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 275</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 140</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 275</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Pre 5</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 140</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 275</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 140</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 275</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Pre 6</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 140</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 275</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 140</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 275</td>
+                        </tr>
 
-            {/* 2. Preschool 1-6 */}
-            <h1 className='text-[#086BB6] md:text-lg text-sm pb-1 pt-3 mt-4 font-medium'>
-                {t('contents.sub_program.sub_ecsl_2')}
-            </h1>
-            <table className="table-fixed w-full border-collapse border border-gray-500">
-                {renderHeader()}
-                <tbody>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Preschool 1</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 135</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 135</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 250</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 250</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Preschool 2</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 135</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 135</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 250</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 250</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Preschool 3</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 135</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 135</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 250</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 250</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Preschool 4</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 140</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 140</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 275</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 275</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Preschool 5</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 140</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 140</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 275</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 275</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Preschool 6</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 140</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 140</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 275</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 275</td>
-                    </tr>
-                </tbody>
-            </table>
+                        {/* Group 2: Younger Learners (6 rows) */}
+                        <tr>
+                            <td rowSpan={6} className="border border-gray-500 bg-white text-[#002060] font-bold text-center align-middle p-1 text-[10px] sm:text-xs">
+                                <div className="[writing-mode:vertical-lr] rotate-180 inline-block leading-tight my-auto">
+                                     <span className="font-simfang">少年班</span><br />
+                                    {t('contents.tuitions.young_learner')}
+                                </div>
+                            </td>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 1</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 160</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 300</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 160</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 300</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 2</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 160</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 300</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 160</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 300</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 3</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 160</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 300</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 160</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 300</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 4</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 170</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 325</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 170</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 325</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 5</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 170</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 325</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 170</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 325</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 6</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 170</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 325</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 170</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 325</td>
+                        </tr>
 
-            {/* 3. Level 1-6 */}
-            <h1 className='text-[#086BB6] md:text-lg text-sm pb-1 pt-3 mt-4 font-medium'>
-                {t('contents.sub_program.sub_ecsl_3')}
-            </h1>
-            <table className="table-fixed w-full border-collapse border border-gray-500">
-                {renderHeader()}
-                <tbody>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 1</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 160</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 160</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 300</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 300</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 2</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 160</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 160</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 300</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 300</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 3</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 160</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 160</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 300</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 300</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 4</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 170</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 170</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 325</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 325</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 5</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 170</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 170</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 325</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 325</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 6</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 170</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 170</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 325</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 325</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            {/* 4. Level 7-12 */}
-            <h1 className='text-[#086BB6] md:text-lg text-sm pb-1 pt-3 mt-4 font-medium'>
-                {t('contents.sub_program.sub_ecsl_4')}
-            </h1>
-            <table className="table-fixed w-full border-collapse border border-gray-500">
-                {renderHeader()}
-                <tbody>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 7</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 185</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 185</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 350</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 350</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 8</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 185</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 185</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 350</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 350</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 9</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 185</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 185</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 350</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 350</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 10</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 195</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 195</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 375</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 375</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 11</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 195</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 195</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 375</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 375</td>
-                    </tr>
-                    <tr>
-                        <td className="text-center border border-gray-500 bg-white text-[#086BB6] font-medium md:text-base text-xs p-2">Level 12</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 195</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 195</td>
-                        <td className="text-center border border-gray-500 bg-[#D9E1F2] text-[#002060]  md:text-base text-xs p-2">$ 375</td>
-                        <td className="text-center border border-gray-500 bg-[#FCE4D6] text-[#002060]  md:text-base text-xs p-2">$ 375</td>
-                    </tr>
-                </tbody>
-            </table>
+                        {/* Group 3: Adult Learners (6 rows) */}
+                        <tr>
+                            <td rowSpan={6} className="border border-gray-500 bg-white text-[#002060] font-bold text-center align-middle p-1 text-[10px] sm:text-xs">
+                                <div className="[writing-mode:vertical-lr] rotate-180 inline-block leading-tight my-auto">
+                                    
+                                    <span className="font-simfang">青年班</span> <br />
+                                    {t('contents.tuitions.adult_learner')}<br />
+                                </div>
+                            </td>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 7</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 185</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 350</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 185</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 350</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 8</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 185</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 350</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 185</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 350</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 9</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 185</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 350</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 185</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 350</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 10</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 195</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 375</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 195</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 375</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 11</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 195</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 375</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 195</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 375</td>
+                        </tr>
+                        <tr>
+                            <td className="border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Level 12</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 195</td>
+                            <td className="border border-gray-500 bg-[#D9E1F2] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 375</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 195</td>
+                            <td className="border border-gray-500 bg-[#FCE4D6] text-[#002060] text-xs sm:text-sm md:text-base p-1 sm:p-1.5">$ 375</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
             {/* Date / Schedule Section */}
-            <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] mt-5 font-medium'>
-                <h1 className='text-white text-center '>
-                    {t('contents.sub_program.dayandtime')}<br /> 授课时间
-                </h1>
+            <div className="overflow-x-auto w-full mt-4">
+                <table className="table-fixed w-full border-collapse border border-gray-500 text-center min-w-[340px]">
+                    <thead>
+                        <tr>
+                            <th className="w-1/3 border border-gray-500 bg-[#FDB913] text-[#002060] font-bold p-1.5 sm:p-2 text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div className="text-xs sm:text-sm md:text-base font-bold">{t('contents.sub_program.dayandtime')}</div>
+                                    <div className="text-[10px] sm:text-xs md:text-sm font-normal"><span className="font-simfang">授课时间</span></div>
+                                </div>
+                            </th>
+                            <th className="w-1/3 border border-gray-500 bg-[#FDB913] text-[#002060] font-bold p-1.5 sm:p-2 text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div className="text-xs sm:text-sm md:text-base font-bold">{t('contents.sub_program.term_title')}</div>
+                                    <div className="text-[10px] sm:text-xs md:text-sm font-normal"><span className="font-simfang">每年学期（四个学期）</span></div>
+                                </div>
+                            </th>
+                            <th className="w-1/3 border border-gray-500 bg-[#FDB913] text-[#002060] font-bold p-1.5 sm:p-2 text-center align-middle">
+                                <div className="flex flex-col items-center justify-center text-center gap-0.5">
+                                    <div className="text-xs sm:text-sm md:text-base font-bold">{t('contents.tuitions.duration')}</div>
+                                    <div className="text-[10px] sm:text-xs md:text-sm font-normal"><span className="font-simfang">学期</span></div>
+                                </div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            {/* Days & Time Column */}
+                            <td className="border border-gray-500 bg-white p-2 sm:p-3 text-center align-top">
+                                <div className="text-xs sm:text-sm md:text-base font-bold text-[#002060]">{t('contents.sub_program.dt_mon_fri')}</div>
+                                <div className="text-xs sm:text-sm text-[#002060] mb-2 font-simfang">周一至周五</div>
+
+                                <div className="grid grid-cols-1 gap-1 text-[10px] sm:text-xs md:text-sm font-medium text-[#002060] pt-1 ">
+                                    <div className="flex flex-col items-center justify-center gap-1 text-[8px] md:text-[14px]  font-medium text-[#002060]">
+                                        <div className=' '>{t('contents.sub_program.morning')}: 7:45AM-10:45AM</div>
+                                        <div className=' '>{t('contents.sub_program.afternoon')}: 1:45PM-4:45PM</div>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            {/* Terms Column */}
+                            <td className="border border-gray-500 bg-white p-2 sm:p-3 text-center align-top">
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-2 gap-y-1 text-[10px] sm:text-xs md:text-sm font-bold text-[#002060]">
+                                    <div>
+                                        <div>{t('contents.sub_program.march_september')}</div>
+                                        <div className="italic font-normal font-simfang">3月份 - 9月份</div>
+                                    </div>
+                                    <div>
+                                        <div>{t('contents.sub_program.june_december')}</div>
+                                        <div className="italic font-normal font-simfang">6月份 - 12月份</div>
+                                    </div>
+                                    <div>
+                                        <div>{t('contents.sub_program.september_march')}</div>
+                                        <div className="italic font-normal font-simfang">9月份 - 3月份</div>
+                                    </div>
+                                    <div>
+                                        <div>{t('contents.sub_program.december_june')}</div>
+                                        <div className="italic font-normal font-simfang">12月份 - 6月份</div>
+                                    </div>
+                                </div>
+                            </td>
+
+                            {/* Duration Column */}
+                            <td className="border border-gray-500 bg-white p-2 sm:p-3 text-center align-top">
+                               
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 text-[10px] sm:text-xs md:text-sm font-bold text-[#002060] ">
+                                    <div className="text-center sm:text-left pl-0 sm:pl-2">
+                                        <div>{t('contents.sub_program.level')}</div>
+                                        <div>={t('contents.sub_program.months')}</div>
+                                        <div>={t('contents.sub_program.hours')}</div>
+                                    </div>
+                                    <div className="text-center sm:text-left italic font-normal font-simfang pl-0 sm:pl-2">
+                                        <div>1 等级 = 1 学期</div>
+                                        <div>= 6 个月</div>
+                                        <div>= 360 小时</div>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <table className="table-fixed w-full border-collapse border border-gray-500 mt-2">
-                <thead>
-                    <tr>
-                        <th className="w-1/3 text-center bg-[#dddddd] border border-gray-500 text-black font-semibold md:text-base text-xs p-2">
-                            {t('contents.sub_program.dayandtime')} <br />授课时间
-                        </th>
-                        <th className="w-1/3 text-center bg-[#dddddd] border border-gray-500 text-black font-semibold md:text-base text-xs p-2">
-                            {t('contents.sub_program.term_title')} <br /> 每年学期 (四个学期)
-                        </th>
-                        <th className="w-1/3 text-center bg-[#dddddd] border border-gray-500 text-black font-semibold md:text-base text-xs p-2">
-                            {t('contents.tuitions.duration')} <br />期間
-                        </th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td className="border border-gray-500 text-center md:text-base text-xs p-2">
-                            {t('contents.sub_program.dt_mon_fri')}<br />周一至周五
-                            <br /> 05:30 PM - 07:00 PM
-                        </td>
-                        <td className="border border-gray-500 text-center md:text-base text-xs p-2">
-                            {t('contents.sub_program.term_csl_jan_july')}
-                            <br />
-                            {t('contents.sub_program.term_csl_july_jun')}
-                            <br />
-                            {t('contents.sub_program.term_csl_apr_oct')}
-                            <br />
-                            {t('contents.sub_program.term_csl_oct_apr')}
-                        </td>
-                        <td className="border border-gray-500 text-center md:text-base text-xs p-2">
-                            1 Level = 1 Term
-                            <br />
-                            = 6 Months
-                            <br />
-                            = 195 Hours
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-            <h1 className='md:text-lg text-xs  text-blue-800 text-center mt-5'>{t('contents.tuitions.txt_foot')}</h1>
+            <br />
+            <h1 className='md:text-lg text-xs font-bold text-blue-800 text-center'>{t('contents.tuitions.txt_foot')}</h1>
             <div className='h-5'></div>
         </section>
     );

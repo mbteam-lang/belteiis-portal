@@ -97,6 +97,7 @@
       "itpc_sunday": "- Sunday: 8:00 AM - 11:00 AM",
       "dt_6_12_morning": "Morning : 7:30 AM - 11:00 AM",
       "dt_6_12_afternoon": "Afternoon : 1:30 PM - 5:00 PM",
+      "ecsl_afternoon": "Afternoon : 1:45 PM - 4:45 PM",
       "action_video": "Action Video",
       "foundation": "Foundation",
       "remark_1": "&#8226; Text Book A + B <br> &#8226; Exercise Book 1 <br> 1- Visual Memory A <br> 2- Visual Memory B <br> 3- Bead Flash Card <br> 4- Feeling of Hands <br> 5- Both Hands Setting <br> 6- First Stage <br> 7- H O & H O <br> 8-Drawing Book ",
@@ -122,7 +123,16 @@
       "remark_b": "&#8226; Text Book A + B <br> &#8226; Activate your Thinking Power 5  <br> &#8226; Exercise Book 11 <br> 1- Calculator 2 <br> 2- Dinosaur 4 <br> 3- Donut 2 <br> 4- Octopus 2, <br> 5- Peacock 3 <br> 6- Present 1 <br> 7- Puppy Book 3 <br> 8- Rabbit with Carrot 4 <br> 9- Sandwich 2 <br> 10- X-Mas Tree 4 <br> 11- Drawing Book",
       "grand": "Grand",
       "remark_grand": "&#8226; Text Book <br> &#8226; Exercise Book 12 <br> 1- Bus Book <br> 2- Clock Book <br> 3- Sheep Book <br> 4- Tennis Book <br> 5- Violin Book <br> 6- Drawing Book ",
-      "standardized_levels": "Standardized Levels"
+      "standardized_levels": "Standardized Levels",
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "march_september": "March - September",
+      "september_march": "September - March",
+      "june_december": "June - December",
+      "december_june": "December - June",
+      "level": "1 Level = 1 Term",
+      "months": "= 6 Months",
+      "hours": "= 60 Hours"
     },
     "tuitions": {
       "advanced": "1. Advanced Kindergarten",
@@ -151,7 +161,10 @@
       "esl": "ESL Fee",
       "csl": "CSL Fee",
       "esl_fee": "ESL Fee",
-      "csl_fee": "CSL Fee"
+      "csl_fee": "CSL Fee", 
+      "starter_preschool": "Starter & Preschool",
+      "young_learner": "Young Learner",
+      "adult_learner": "Adult Learner"
     },
     "condition": {
       "js_title": "Terms and Conditions for BELTEI IS APP",
