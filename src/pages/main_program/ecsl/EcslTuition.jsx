@@ -69,8 +69,8 @@ export default function EcslTuition() {
                         <tr>
                             <td rowSpan={8} className="w-[12%] border border-gray-500 bg-white text-[#002060] font-bold text-center align-middle p-1 text-[10px] sm:text-xs">
                                 <div className="[writing-mode:vertical-lr] rotate-180 inline-block leading-tight my-auto">
-                                     <span className="font-simfang">幼儿班及少儿班</span><br />
-                                     {t('contents.tuitions.starter_preschool')}
+                                    <span className="font-simfang">幼儿班及少儿班</span><br />
+                                    {t('contents.tuitions.starter_preschool')}
                                 </div>
                             </td>
                             <td className="w-[18%] border border-gray-500 bg-white text-[#E00000] font-bold text-xs sm:text-sm md:text-base p-1 sm:p-1.5">Starter 1</td>
@@ -133,7 +133,7 @@ export default function EcslTuition() {
                         <tr>
                             <td rowSpan={6} className="border border-gray-500 bg-white text-[#002060] font-bold text-center align-middle p-1 text-[10px] sm:text-xs">
                                 <div className="[writing-mode:vertical-lr] rotate-180 inline-block leading-tight my-auto">
-                                     <span className="font-simfang">少年班</span><br />
+                                    <span className="font-simfang">少年班</span><br />
                                     {t('contents.tuitions.young_learner')}
                                 </div>
                             </td>
@@ -183,7 +183,7 @@ export default function EcslTuition() {
                         <tr>
                             <td rowSpan={6} className="border border-gray-500 bg-white text-[#002060] font-bold text-center align-middle p-1 text-[10px] sm:text-xs">
                                 <div className="[writing-mode:vertical-lr] rotate-180 inline-block leading-tight my-auto">
-                                    
+
                                     <span className="font-simfang">青年班</span> <br />
                                     {t('contents.tuitions.adult_learner')}<br />
                                 </div>
@@ -298,7 +298,7 @@ export default function EcslTuition() {
 
                             {/* Duration Column */}
                             <td className="border border-gray-500 bg-white p-2 sm:p-3 text-center align-top">
-                               
+
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 text-[10px] sm:text-xs md:text-sm font-bold text-[#002060] ">
                                     <div className="text-center sm:text-left pl-0 sm:pl-2">
                                         <div>{t('contents.sub_program.level')}</div>
