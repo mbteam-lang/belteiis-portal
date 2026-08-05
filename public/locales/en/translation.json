@@ -158,10 +158,8 @@
       "time": "Time",
       "hours": "Hours",
       "foot_enrollment": "Enrollment is Available Every day!",
-      "esl": "ESL Fee",
-      "csl": "CSL Fee",
-      "esl_fee": "ESL Fee",
-      "csl_fee": "CSL Fee", 
+      "esl": "ESL",
+      "csl": "CSL",
       "starter_preschool": "Starter & Preschool",
       "young_learner": "Young Learner",
       "adult_learner": "Adult Learner"
