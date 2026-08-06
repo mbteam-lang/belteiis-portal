@@ -18,13 +18,13 @@ export default function CtaBanner() {
                     <div className="flex flex-wrap items-center justify-center gap-4">
                         <Link
                             to="/esl-tuition"
-                            className="bg-white text-blue-600 font-bold text-sm px-6 py-3.5 rounded-xl hover:bg-blue-50 transition shadow-md"
+                            className="bg-white text-blue-600 font-semibold text-sm px-6 py-3.5 rounded-xl hover:bg-blue-50 transition shadow-md"
                         >
                             តារាងថ្លៃសិក្សា
                         </Link>
                         <a
                             href="tel:+85523999999"
-                            className="bg-blue-600 text-white font-bold text-sm px-6 py-3.5 rounded-xl hover:bg-blue-700 border border-white/20 transition"
+                            className="bg-blue-600 text-white font-semibold text-sm px-6 py-3.5 rounded-xl hover:bg-blue-700 border border-white/20 transition"
                         >
                             ទំនាក់ទំនងសាកសួរ
                         </a>

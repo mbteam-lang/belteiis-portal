@@ -12,7 +12,7 @@ export default function Esl() {
     const navigate = useNavigate();
 
     return (
-        <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
+        <section className='max-w-7xl w-full m-auto md:px-5 px-0'>
             <div className=" ">
                 {eslMenu.map((item, index) => (
                     <div className="space-y-4" key={index}>

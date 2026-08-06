@@ -9,6 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { eslDetails } from '@/data/esl';
 import ImagePreviewModal from '@/components/ImagePreviewModal';
 import SectionHeading from '@/components/SectionHeading';
+import ScheduleCard from '@/components/ScheduleCard';
 
 export default function EslDetail() {
     const { id } = useParams();
@@ -31,7 +32,7 @@ export default function EslDetail() {
                                             <SchoolIcon className='!h-5 !w-5 md:!h-6 md:!w-6' />
                                         </div>
 
-                                        <h1 className='line-clamp-2 min-w-0 flex-1 text-base font-bold leading-snug tracking-tight text-[#0181ca] dark:text-sky-400 sm:text-lg md:text-2xl'>
+                                        <h1 className='line-clamp-2 min-w-0 flex-1 text-base font-semibold leading-snug tracking-tight text-[#0181ca] dark:text-sky-400 sm:text-lg md:text-2xl'>
                                             {t(subItem.title)}
                                         </h1>
                                     </div>
@@ -58,7 +59,7 @@ export default function EslDetail() {
                                     <div className="mb-8 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
                                         <div className="flex items-center gap-2 mb-3 text-[#0181ca] dark:text-sky-400">
                                             <MenuBookIcon className="!w-5 !h-5" />
-                                            <h2 className="font-semibold text-base md:text-lg">{t('description') || 'Description'}</h2>
+                                            <h2 className="font-semibold text-base md:text-lg">{t('contents.sub_program.description')}</h2>
                                         </div>
                                         <div
                                             className="text-[14px] md:text-[15.5px] text-gray-700 dark:text-slate-200 leading-7 text-justify break-words whitespace-pre-wrap"
@@ -98,61 +99,27 @@ export default function EslDetail() {
 
                                     {/* ---------- DATE & TIME ---------- */}
                                     <SectionHeading label={t(mainItem.dayandtime)} />
-                                    <div className="md:flex w-full gap-5 mb-8">
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                                         {subItem.dt_full && subItem.dt_full.length > 0 && (
-                                            <div className="w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6 mb-4 md:mb-0">
-                                                {subItem.dt_full.map((item, i) => (
-                                                    i === 0 ? (
-                                                        <div key={i} className="flex items-center gap-2 text-[#0181ca] dark:text-sky-400 mb-4 pb-3 border-b border-sky-100 dark:border-slate-700">
-                                                            <span className="w-8 h-8 rounded-full bg-sky-100 dark:bg-sky-950 flex items-center justify-center flex-shrink-0">
-                                                                <AccessTimeIcon className="!w-4 !h-4" />
-                                                            </span>
-                                                            <h2 className="md:text-lg text-sm font-semibold">{t(item.title)}</h2>
-                                                        </div>
-                                                    ) : (
-                                                        <div key={i} className="border-l-4 border-[#0181ca]/70 dark:border-sky-400/70 pl-4 mb-3 last:mb-0 py-1">
-                                                            <h2 className="md:text-base text-sm text-gray-700 dark:text-slate-200">{t(item.title)}</h2>
-                                                        </div>
-                                                    )
-                                                ))}
-                                            </div>
+                                            <ScheduleCard
+                                                title={`${t('contents.sub_program.els_full_time')} (${t(subItem.dt_full[0]?.title)})`}
+                                                dayLabel="Mon"
+                                                sessions={subItem.dt_full.slice(1).map(item => t(item.title))}
+                                            />
                                         )}
                                         {subItem.dt_part && subItem.dt_part.length > 0 && (
-                                            <div className="w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
-                                                {subItem.dt_part.map((item, i) => (
-                                                    i === 0 ? (
-                                                        <div key={i} className="flex items-center gap-2 text-[#0181ca] dark:text-sky-400 mb-4 pb-3 border-b border-sky-100 dark:border-slate-700">
-                                                            <span className="w-8 h-8 rounded-full bg-sky-100 dark:bg-sky-950 flex items-center justify-center flex-shrink-0">
-                                                                <AccessTimeIcon className="!w-4 !h-4" />
-                                                            </span>
-                                                            <h2 className="md:text-lg text-sm font-semibold">{t(item.title)}</h2>
-                                                        </div>
-                                                    ) : (
-                                                        <div key={i} className="border-l-4 border-[#0181ca]/70 dark:border-sky-400/70 pl-4 mb-3 last:mb-0 py-1">
-                                                            <h2 className="md:text-base text-sm text-gray-700 dark:text-slate-200">{t(item.title)}</h2>
-                                                        </div>
-                                                    )
-                                                ))}
-                                            </div>
+                                            <ScheduleCard
+                                                title={`${t('contents.sub_program.els_part_time')} (${t(subItem.dt_part[0]?.title)})`}
+                                                dayLabel="Mon"
+                                                sessions={subItem.dt_part.slice(1).map(item => t(item.title))}
+                                            />
                                         )}
-
                                         {subItem.dt && subItem.dt.length > 0 && (
-                                            <div className="w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
-                                                {subItem.dt.map((item, i) => (
-                                                    i === 0 ? (
-                                                        <div key={i} className="flex items-center gap-2 text-[#0181ca] dark:text-sky-400 mb-4 pb-3 border-b border-sky-100 dark:border-slate-700">
-                                                            <span className="w-8 h-8 rounded-full bg-sky-100 dark:bg-sky-950 flex items-center justify-center flex-shrink-0">
-                                                                <AccessTimeIcon className="!w-4 !h-4" />
-                                                            </span>
-                                                            <h2 className="md:text-lg text-sm font-semibold">{t(item.title)}</h2>
-                                                        </div>
-                                                    ) : (
-                                                        <div key={i} className="border-l-4 border-[#0181ca]/70 dark:border-sky-400/70 pl-4 mb-3 last:mb-0 py-1">
-                                                            <h2 className="md:text-base text-sm text-gray-700 dark:text-slate-200">{t(item.title)}</h2>
-                                                        </div>
-                                                    )
-                                                ))}
-                                            </div>
+                                            <ScheduleCard
+                                                title={t(subItem.dt[0]?.title)}
+                                                dayLabel="Mon"
+                                                sessions={subItem.dt.slice(1).map(item => t(item.title))}
+                                            />
                                         )}
                                     </div>
 

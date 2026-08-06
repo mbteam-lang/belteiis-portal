@@ -12,7 +12,7 @@ export default function Csl() {
     const { t } = useTranslation();
 
     return (
-        <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
+        <section className='max-w-7xl w-full m-auto md:px-5 px-0'>
             <div className=" ">
                 {cslMenu.map((item, index) => (
                     <div className="space-y-4" key={index}>

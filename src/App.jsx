@@ -118,12 +118,12 @@ export default function App() {
                         </div>
                         <div>
                             <h1 className="text-base font-black text-blue-900 dark:text-sky-400 tracking-tight leading-none">BELTEI</h1>
-                            <p className="text-[9px] font-bold text-slate-400 dark:text-slate-400 uppercase tracking-widest mt-0.5">International School</p>
+                            <p className="text-[9px] font-semibold text-slate-400 dark:text-slate-400 uppercase tracking-widest mt-0.5">International School</p>
                         </div>
                     </Link>
 
                     {/* Navigation Menu */}
-                    <nav className="flex items-center gap-6 xl:gap-8 text-sm font-bold">
+                    <nav className="flex items-center gap-6 xl:gap-8 text-sm font-semibold">
 
                         {/* Home Link */}
                         <Link
@@ -174,7 +174,7 @@ export default function App() {
                                                 <Link
                                                     key={index}
                                                     to={item.link}
-                                                    className={`block px-4 py-2.5 transition-colors ${isSubItemActive ? 'bg-amber-50 dark:bg-slate-800 text-amber-600 dark:text-amber-400 font-bold' : 'text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-700 hover:text-indigo-600 dark:hover:text-sky-400'
+                                                    className={`block px-4 py-2.5 transition-colors ${isSubItemActive ? 'bg-amber-50 dark:bg-slate-800 text-amber-600 dark:text-amber-400 font-semibold' : 'text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-700 hover:text-indigo-600 dark:hover:text-sky-400'
                                                         }`}
                                                 >
                                                     <span className="text-xs">
@@ -215,7 +215,7 @@ export default function App() {
                                                 <Link
                                                     key={index}
                                                     to={item.tuition}
-                                                    className={`block px-4 py-2.5 transition-colors ${isSubTuitionActive ? 'bg-amber-50 dark:bg-slate-800 text-amber-600 dark:text-amber-400 font-bold' : 'text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-700 hover:text-indigo-600 dark:hover:text-sky-400'
+                                                    className={`block px-4 py-2.5 transition-colors ${isSubTuitionActive ? 'bg-amber-50 dark:bg-slate-800 text-amber-600 dark:text-amber-400 font-semibold' : 'text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-700 hover:text-indigo-600 dark:hover:text-sky-400'
                                                         }`}
                                                 >
                                                     <span className="text-xs">
@@ -237,7 +237,7 @@ export default function App() {
                             onClick={handleThemeToggle}
                             title={currentTheme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
                             aria-label="Toggle Theme"
-                            className="bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold p-2 sm:px-3 sm:py-2 rounded-full border border-slate-200/80 dark:border-slate-700 shadow-sm transition-all flex items-center gap-1.5 text-xs sm:text-sm focus:outline-none"
+                            className="bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold p-2 sm:px-3 sm:py-2 rounded-full border border-slate-200/80 dark:border-slate-700 shadow-sm transition-all flex items-center gap-1.5 text-xs sm:text-sm focus:outline-none"
                         >
                             {currentTheme === 'dark' ? (
                                 <>
@@ -254,7 +254,7 @@ export default function App() {
 
                         {/* Language Selector */}
                         <div className="relative group">
-                            <button className="bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold px-4 py-2 rounded-full border border-slate-200/80 dark:border-slate-700 shadow-sm transition-all flex items-center gap-2 text-xs sm:text-sm focus:outline-none">
+                            <button className="bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold px-4 py-2 rounded-full border border-slate-200/80 dark:border-slate-700 shadow-sm transition-all flex items-center gap-2 text-xs sm:text-sm focus:outline-none">
                                 <span className="text-base leading-none">{selectedLanguage?.country_code}</span>
                                 <span className="hidden sm:inline">{selectedLanguage?.name}</span>
                                 <ChevronDown className="w-3.5 h-3.5 text-slate-400 dark:text-slate-300 group-hover:rotate-180 transition-transform duration-200" />
@@ -265,7 +265,7 @@ export default function App() {
                                     {languages.map((language) => (
                                         <button
                                             key={language.id}
-                                            className="w-full flex items-center gap-3 px-4 py-2 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-700 hover:text-indigo-600 dark:hover:text-sky-400 transition-colors text-left"
+                                            className="w-full flex items-center gap-3 px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-700 hover:text-indigo-600 dark:hover:text-sky-400 transition-colors text-left"
                                             onClick={() => handleLanguageChange(language.code)}
                                         >
                                             <span className="text-base">{language.country_code}</span> {language.name}

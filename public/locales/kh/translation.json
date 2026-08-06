@@ -93,8 +93,8 @@
       "esl_morning": "ព្រឹក​ : 8:00 AM - 10:30 AM",
       "esl_afternoon": "រសៀល : 2:00 PM - 4:30 PM",
       "esl_evening": "ល្ងាច : 5:30 PM - 7:00 PM",
-      "itpc_saturday": "- សៅរ៍: 8:00 AM - 11:00 AM",
-      "itpc_sunday": "- អាទិត្យ: 8:00 AM - 11:00 AM",
+      "itpc_saturday": "សៅរ៍: 8:00 AM - 11:00 AM",
+      "itpc_sunday": "អាទិត្យ: 8:00 AM - 11:00 AM",
       "dt_6_12_morning": "ព្រឹក​ : 7:30 AM - 11:00 AM",
       "dt_6_12_afternoon": "រសៀល : 1:30 PM - 5:00 PM",
       "ecsl_afternoon": "រសៀល : 1:45 PM - 4:45 PM",
@@ -126,13 +126,15 @@
       "standardized_levels": "កម្រិតសិក្សាស្តង់ដារ",
       "morning": "ព្រឹក",
       "afternoon": "រសៀល",
+      "evening": "ល្ងាច",
       "march_september": "មករា - កញ្ញា",
       "september_march": "កញ្ញា - មករា",
       "june_december": " ខែមិថុនា - ធ្នូ",
       "december_june": "ធ្នូ -  ខែមិថុនា",
       "level": "១ កម្រិត = ១ វគ្គសិក្សា",
       "months": "៦ ខែ",
-      "hours": "៣៦០ ម៉ោង"
+      "hours": "៣៦០ ម៉ោង",
+      "description": "ការពិពណ៌នា"
     },
     "tuitions": {
       "advanced": "១.មត្តេយ្យកម្រិតខ្ពស់",

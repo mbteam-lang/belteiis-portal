@@ -43,7 +43,7 @@ export default function WhoWeAre() {
                         {/* Floating Active Member Circle Badge */}
                         <div className="absolute -top-6 -left-4 sm:-top-8 sm:-left-6 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-blue-500 dark:bg-sky-600 text-white flex flex-col items-center justify-center shadow-xl border-4 border-white dark:border-slate-800 animate-bounce [animation-duration:4s]">
                             <span className="text-xl sm:text-2xl font-black leading-none">1k+</span>
-                            <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider mt-0.5 text-blue-100 text-center px-1">
+                            <span className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider mt-0.5 text-blue-100 text-center px-1">
                                 Member Active
                             </span>
                         </div>
@@ -58,7 +58,7 @@ export default function WhoWeAre() {
                 <div className="lg:col-span-7 flex flex-col items-start gap-6 text-left">
                     
                     {/* Section Label */}
-                    <span className="text-xs font-extrabold tracking-widest text-blue-500 dark:text-sky-400 uppercase bg-blue-50 dark:bg-sky-950/60 px-3.5 py-1 rounded-full border border-transparent dark:border-sky-800/40">
+                    <span className="text-xs font-semibold tracking-widest text-blue-500 dark:text-sky-400 uppercase bg-blue-50 dark:bg-sky-950/60 px-3.5 py-1 rounded-full border border-transparent dark:border-sky-800/40">
                         WHO WE ARE
                     </span>
 
@@ -82,7 +82,7 @@ export default function WhoWeAre() {
                                         <IconComp size={22} />
                                     </div>
                                     <div>
-                                        <h4 className="text-base font-bold text-slate-800 dark:text-slate-100">
+                                        <h4 className="text-base font-semibold text-slate-800 dark:text-slate-100">
                                             {item.title} <span className="text-xs font-normal text-slate-400 dark:text-slate-400">({item.titleKh})</span>
                                         </h4>
                                         <p className="text-xs text-slate-500 dark:text-slate-300 mt-1 leading-relaxed">

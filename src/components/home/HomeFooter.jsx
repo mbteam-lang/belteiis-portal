@@ -11,7 +11,7 @@ export default function HomeFooter() {
                         <GraduationCap size={20} />
                     </div>
                     <div className="flex flex-col text-left">
-                        <span className="font-bold text-slate-800 dark:text-slate-100 text-sm">សាលាប៊ែលធី អន្តរជាតិ</span>
+                        <span className="font-semibold text-slate-800 dark:text-slate-100 text-sm">សាលាប៊ែលធី អន្តរជាតិ</span>
                         <span className="text-[11px] text-slate-400 dark:text-slate-400">BELTEI International School • ISO 9001:2015</span>
                     </div>
                 </div>

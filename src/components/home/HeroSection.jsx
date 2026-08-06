@@ -24,7 +24,7 @@ export default function HeroSection() {
                     <div className="lg:col-span-7 flex flex-col items-start gap-5 text-left">
                         
                         {/* Pill Badge */}
-                        <div className="inline-block bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs font-extrabold px-4 py-1.5 rounded-full tracking-wider uppercase">
+                        <div className="inline-block bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs font-semibold px-4 py-1.5 rounded-full tracking-wider uppercase">
                             #WE ARE BEST FOR LEARNER • ថ្នាលអប់រំប៊ែលធី
                         </div>
 
@@ -42,7 +42,7 @@ export default function HeroSection() {
                         <div className="pt-2">
                             <Link
                                 to="/esl"
-                                className="inline-flex items-center justify-center gap-2 bg-white text-blue-600 hover:bg-blue-50 font-bold text-sm px-7 py-3.5 rounded-xl transition-all duration-200 shadow-lg active:scale-95"
+                                className="inline-flex items-center justify-center gap-2 bg-white text-blue-600 hover:bg-blue-50 font-semibold text-sm px-7 py-3.5 rounded-xl transition-all duration-200 shadow-lg active:scale-95"
                             >
                                 <span>Discover More</span>
                                 <ArrowRight size={18} />
@@ -55,14 +55,14 @@ export default function HeroSection() {
                     <div className="lg:col-span-5 relative flex justify-center">
                         <div className="relative w-full max-w-md aspect-[4/3] sm:aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20 group bg-blue-600">
                             <img
-                                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=900"
+                                src="https://beltei.edu.kh/asset/img/school/campus/school-B27.jpg"
                                 alt="Students with laptop"
                                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-blue-900/60 via-transparent to-transparent" />
                             
                             <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-                                <div className="bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-lg text-slate-800 text-xs font-bold shadow-md">
+                                <div className="bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-lg text-slate-800 text-xs font-semibold shadow-md">
                                     🎓 BELTEI International School
                                 </div>
                             </div>

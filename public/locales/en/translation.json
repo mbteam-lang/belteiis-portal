@@ -93,8 +93,8 @@
       "esl_morning": "Morning : 8:00 AM - 10:30 AM",
       "esl_afternoon": "Afternoon : 2:00 PM - 4:30 PM",
       "esl_evening": "Evening : 5:30 PM - 7:00 PM",
-      "itpc_saturday": "- Saturday: 8:00 AM - 11:00 AM",
-      "itpc_sunday": "- Sunday: 8:00 AM - 11:00 AM",
+      "itpc_saturday": "Saturday: 8:00 AM - 11:00 AM",
+      "itpc_sunday": "Sunday: 8:00 AM - 11:00 AM",
       "dt_6_12_morning": "Morning : 7:30 AM - 11:00 AM",
       "dt_6_12_afternoon": "Afternoon : 1:30 PM - 5:00 PM",
       "ecsl_afternoon": "Afternoon : 1:45 PM - 4:45 PM",
@@ -126,13 +126,15 @@
       "standardized_levels": "Standardized Levels",
       "morning": "Morning",
       "afternoon": "Afternoon",
+      "evening": "Evening",
       "march_september": "March - September",
       "september_march": "September - March",
       "june_december": "June - December",
       "december_june": "December - June",
       "level": "1 Level = 1 Term",
       "months": "= 6 Months",
-      "hours": "= 60 Hours"
+      "hours": "= 60 Hours",
+      "description": "Description"
     },
     "tuitions": {
       "advanced": "1. Advanced Kindergarten",

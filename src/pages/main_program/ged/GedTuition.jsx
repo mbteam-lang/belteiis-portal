@@ -7,10 +7,10 @@ export default function GedTuition() {
     const { t } = useTranslation();
 
     return (
-        <section className='md:w-11/12 w-full m-auto md:px-5 px-0 space-y-6'>
+        <section className='max-w-7xl w-full m-auto md:px-5 px-0 space-y-6'>
             {/* Main Header */}
             <div className='w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center rounded-sm'>
-                <h1 className='text-white text-center font-bold text-base md:text-xl'>
+                <h1 className='text-white text-center font-semibold text-base md:text-xl'>
                     {t('header.tuition_fee')}
                 </h1>
             </div>
@@ -90,21 +90,53 @@ export default function GedTuition() {
                         </tr>
                     </thead>
                     <tbody>
-                        {[
-                            { grade: '1', s1: '$ 320', s2: '$ 320', yr: '$ 600' },
-                            { grade: '2', s1: '$ 320', s2: '$ 320', yr: '$ 600' },
-                            { grade: '3', s1: '$ 345', s2: '$ 345', yr: '$ 650' },
-                            { grade: '4', s1: '$ 345', s2: '$ 345', yr: '$ 650' },
-                            { grade: '5', s1: '$ 370', s2: '$ 370', yr: '$ 700' },
-                            { grade: '6', s1: '$ 370', s2: '$ 370', yr: '$ 700' },
-                        ].map((row) => (
-                            <tr key={row.grade} className="even:bg-[#FABE77] odd:bg-gray-100">
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.grade}</td>
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.s1}</td>
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.s2}</td>
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.yr}</td>
-                            </tr>
-                        ))}
+                        {/* Grade 1*/}
+                        <tr className="bg-gray-100">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">1</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 320</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 320</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 600</td>
+                        </tr>
+
+                        {/* Grade 2*/}
+                        <tr className="bg-[#FABE77]">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">2</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 320</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 320</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 600</td>
+                        </tr>
+
+                        {/* Grade 3*/}
+                        <tr className="bg-gray-100">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">3</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 345</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 345</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 650</td>
+                        </tr>
+
+                        {/* Grade 4*/}
+                        <tr className="bg-[#FABE77]">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">4</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 345</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 345</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 650</td>
+                        </tr>
+
+                        {/* Grade 5*/}
+                        <tr className="bg-gray-100">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">5</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 370</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 370</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 700</td>
+                        </tr>
+
+                        {/* Grade 6*/}
+                        <tr className="bg-[#FABE77]">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">6</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 370</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 370</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 700</td>
+                        </tr>
                     </tbody>
                     <tfoot>
                         <tr>
@@ -144,21 +176,48 @@ export default function GedTuition() {
                         </tr>
                     </thead>
                     <tbody>
-                        {[
-                            { grade: '7', s1: '$ 420', s2: '$ 420', yr: '$ 800' },
-                            { grade: '8', s1: '$ 420', s2: '$ 420', yr: '$ 800' },
-                            { grade: '9', s1: '$ 445', s2: '$ 445', yr: '$ 850' },
-                            { grade: '10', s1: '$ 445', s2: '$ 445', yr: '$ 850' },
-                            { grade: '11', s1: '$ 445', s2: '$ 445', yr: '$ 850' },
-                            { grade: '12', s1: '$ 445', s2: '$ 445', yr: '$ 850' },
-                        ].map((row) => (
-                            <tr key={row.grade} className="even:bg-[#a9ddf3] odd:bg-gray-100">
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.grade}</td>
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.s1}</td>
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.s2}</td>
-                                <td className="text-center border border-slate-300 md:text-lg text-xs p-2">{row.yr}</td>
-                            </tr>
-                        ))}
+                        {/* Grade 7*/}
+                        <tr className="bg-gray-100">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">7</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 420</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 420</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 800</td>
+                        </tr>
+                        {/* Grade 8*/}
+                        <tr className="bg-[#a9ddf3]">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">8</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 420</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 420</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 800</td>
+                        </tr>
+                        {/* Grade 9*/}
+                        <tr className="bg-gray-100">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">9</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 850</td>
+                        </tr>
+                        {/* Grade 10*/}
+                        <tr className="bg-[#a9ddf3]">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">10</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 850</td>
+                        </tr>
+                        {/* Grade 11*/}
+                        <tr className="bg-gray-100">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">11</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 850</td>
+                        </tr>
+                        {/* Grade 12*/}
+                        <tr className="bg-[#a9ddf3]">
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">12</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 445</td>
+                            <td className="text-center border border-slate-300 md:text-lg text-xs p-2">$ 850</td>
+                        </tr>
                     </tbody>
                     <tfoot>
                         <tr>
@@ -173,7 +232,7 @@ export default function GedTuition() {
             {/* Schedule Section */}
             <div className='space-y-2'>
                 <div className='w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center rounded-sm'>
-                    <h2 className='text-white text-center font-bold text-base md:text-xl'>
+                    <h2 className='text-white text-center font-semibold text-base md:text-xl'>
                         {t('contents.sub_program.dayandtime')}
                     </h2>
                 </div>
@@ -193,24 +252,24 @@ export default function GedTuition() {
                     </thead>
                     <tbody>
                         <tr>
-                            <td className="border border-slate-300 text-center md:text-base text-xs p-2">
+                            <td className="border border-slate-300 text-center md:text-base text-[8px] p-1">
                                 {t('contents.tuitions.sub_elementary')}
                             </td>
-                            <td className="border border-slate-300 text-center md:text-base text-xs p-2">
+                            <td className="border border-slate-300 text-center md:text-base text-[8px] p-1">
                                 {t('contents.sub_program.dt_mon_sat')}
                             </td>
-                            <td className="border border-slate-300 text-center md:text-base text-xs p-2">
+                            <td className="border border-slate-300 text-center md:text-base text-[8px] p-1">
                                 {t('contents.sub_program.dt_morning')}<br />{t('contents.sub_program.dt_afternoon')}
                             </td>
                         </tr>
                         <tr>
-                            <td className="border border-slate-300 text-center md:text-base text-xs p-2">
+                            <td className="border border-slate-300 text-center md:text-base text-[8px] p-1">
                                 {t('contents.tuitions.sub_junior')}
                             </td>
-                            <td className="border border-slate-300 text-center md:text-base text-xs p-2">
+                            <td className="border border-slate-300 text-center md:text-base text-[8px] p-1">
                                 {t('contents.sub_program.dt_mon_sat')}
                             </td>
-                            <td className="border border-slate-300 text-center md:text-base text-xs p-2">
+                            <td className="border border-slate-300 text-center md:text-base text-[8px] p-1">
                                 {t('contents.sub_program.dt_6_12_morning')}<br />{t('contents.sub_program.dt_6_12_afternoon')}
                             </td>
                         </tr>
@@ -226,7 +285,7 @@ export default function GedTuition() {
                 </table>
             </div>
 
-            <p className='md:text-lg text-xs font-bold text-blue-800 text-center pt-2'>
+            <p className='md:text-lg text-xs font-semibold text-blue-800 text-center pt-2'>
                 {t('contents.tuitions.txt_foot')}
             </p>
         </section>

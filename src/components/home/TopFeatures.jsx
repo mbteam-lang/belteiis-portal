@@ -40,7 +40,7 @@ export default function TopFeatures() {
                                 <IconComp size={22} />
                             </div>
                             <div className="min-w-0">
-                                <h4 className="text-sm font-bold text-slate-800 dark:text-slate-100 leading-tight">
+                                <h4 className="text-sm font-semibold text-slate-800 dark:text-slate-100 leading-tight">
                                     {feat.title}
                                 </h4>
                                 <p className="text-[11px] text-slate-400 dark:text-slate-400 mt-1 line-clamp-1">

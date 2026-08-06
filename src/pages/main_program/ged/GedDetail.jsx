@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { gedDetails } from '@/data/ged';
 import ImagePreviewModal from '@/components/ImagePreviewModal';
 import SectionHeading from '@/components/SectionHeading';
+import ScheduleCard from '@/components/ScheduleCard';
 
 export default function GedDetail() {
     const { id } = useParams();
@@ -25,7 +26,7 @@ export default function GedDetail() {
                                 <div className='mb-2 border-b border-sky-100 dark:border-slate-800 bg-gradient-to-l from-sky-50 via-white to-blue-50 dark:from-slate-900 dark:via-[#162038] dark:to-slate-900 rounded-lg'>
                                     <div className='mx-auto flex flex-row items-center justify-between gap-3 px-4 py-5 md:px-8 md:py-6'>
                                         <div className='flex min-w-0 items-center gap-3'>
-                                            <h1 className='line-clamp-2 text-lg font-bold tracking-tight text-[#0181ca] dark:text-sky-400 md:text-2xl'>
+                                            <h1 className='line-clamp-2 text-lg font-semibold tracking-tight text-[#0181ca] dark:text-sky-400 md:text-2xl'>
                                                 {t(subItem.title)}
                                             </h1>
                                         </div>
@@ -53,7 +54,7 @@ export default function GedDetail() {
                                     <div className="mb-8 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
                                         <div className="flex items-center gap-2 mb-3 text-[#0181ca] dark:text-sky-400">
                                             <MenuBookIcon className="!w-5 !h-5" />
-                                            <h2 className="font-semibold text-base md:text-lg">{t('description') || 'Description'}</h2>
+                                            <h2 className="font-semibold text-base md:text-lg">{t('contents.sub_program.description') || 'Description'}</h2>
                                         </div>
                                         <div
                                             className="text-[14px] md:text-[15.5px] text-gray-700 dark:text-slate-200 leading-7 text-justify break-words whitespace-pre-wrap"
@@ -63,7 +64,7 @@ export default function GedDetail() {
 
                                     {/* ---------- CURRICULUM / SUBJECTS ---------- */}
                                     <SectionHeading label={t(mainItem.curriculum)} />
-                                    <div className="mb-8 w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
+                                    <div className="mb-8 w-full">
                                         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4'>
                                             {subItem.subjects && subItem.subjects.map((subject, sIdx) => {
                                                 const IconComponent = subject.icon;
@@ -85,23 +86,14 @@ export default function GedDetail() {
 
                                     {/* ---------- DATE & TIME ---------- */}
                                     <SectionHeading label={t(mainItem.dayandtime)} />
-                                    <div className="md:flex w-full gap-5 mb-8">
-                                        <div className="w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
-                                            {subItem.dt && subItem.dt.map((item, i) => (
-                                                i === 0 ? (
-                                                    <div key={i} className="flex items-center gap-2 text-[#0181ca] dark:text-sky-400 mb-4 pb-3 border-b border-sky-100 dark:border-slate-700">
-                                                        <span className="w-8 h-8 rounded-full bg-sky-100 dark:bg-sky-950 flex items-center justify-center flex-shrink-0">
-                                                            <AccessTimeIcon className="!w-4 !h-4" />
-                                                        </span>
-                                                        <h2 className="md:text-lg text-sm font-semibold">{t(item.title)}</h2>
-                                                    </div>
-                                                ) : (
-                                                    <div key={i} className={`border-l-4 ${item.color || 'border-[#0181ca]/70 dark:border-sky-400/70'} pl-4 mb-3 last:mb-0 py-1`}>
-                                                        <h2 className="md:text-base text-sm text-gray-700 dark:text-slate-200">{t(item.title)}</h2>
-                                                    </div>
-                                                )
-                                            ))}
-                                        </div>
+                                    <div className="mb-8 max-w-2xl">
+                                        {subItem.dt && subItem.dt.length > 0 && (
+                                            <ScheduleCard
+                                                title={t(subItem.dt[0]?.title)}
+                                                dayLabel="Mon"
+                                                sessions={subItem.dt.slice(1).map(item => t(item.title))}
+                                            />
+                                        )}
                                     </div>
 
                                     {/* ---------- CERTIFICATE ---------- */}

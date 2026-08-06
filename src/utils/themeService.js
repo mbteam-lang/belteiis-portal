@@ -7,10 +7,7 @@ export const getTheme = () => {
     if (savedTheme && ['light', 'dark'].includes(savedTheme)) {
         return savedTheme;
     }
-    // Default to system preference or light
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        return 'dark';
-    }
+    // Default to light mode
     return 'light';
 };
 

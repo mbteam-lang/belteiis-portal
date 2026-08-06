@@ -18,6 +18,7 @@ import Ima_Exam_5 from '@/assets/images/main_program/ima/ima_exam_5.jpg';
 import Ima_Exam_6 from '@/assets/images/main_program/ima/ima_exam_6.jpg';
 import ImagePreviewModal from '@/components/ImagePreviewModal';
 import SectionHeading from '@/components/SectionHeading';
+import ScheduleCard from '@/components/ScheduleCard';
 
 export default function Ima() {
     usePageTitle('កម្មវិធី អភិវឌ្ឍបញ្ញា IMA', 'Intelligent Mental-Arithmetic');
@@ -147,7 +148,7 @@ export default function Ima() {
                         <div className='mb-2 border-b border-sky-100 dark:border-slate-800 bg-gradient-to-l from-sky-50 via-white to-blue-50 dark:from-slate-900 dark:via-[#162038] dark:to-slate-900 rounded-lg'>
                             <div className='mx-auto flex flex-row items-center justify-between gap-3 px-4 py-5 md:px-8 md:py-6'>
                                 <div className='flex min-w-0 items-center gap-3'>
-                                    <h1 className='line-clamp-2 text-lg font-bold tracking-tight text-[#0181ca] dark:text-sky-400 md:text-2xl'>
+                                    <h1 className='line-clamp-2 text-lg font-semibold tracking-tight text-[#0181ca] dark:text-sky-400 md:text-2xl'>
                                         {item.title}
                                     </h1>
                                 </div>
@@ -181,7 +182,7 @@ export default function Ima() {
 
                             {/* ---------- ABOUT ---------- */}
                             <SectionHeading label={item.about} />
-                            <div className="mb-8 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6 space-y-4">
+                            <div className="mb-8 space-y-4">
                                 <div
                                     className="text-[14px] md:text-[15.5px] text-gray-700 dark:text-slate-200 leading-7 text-justify break-words whitespace-pre-wrap"
                                     dangerouslySetInnerHTML={{ __html: item.about_detail }}
@@ -201,7 +202,7 @@ export default function Ima() {
 
                             {/* ---------- CURRICULUM ---------- */}
                             <SectionHeading label={item.curriculum} />
-                            <div className="mb-8 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6 space-y-4">
+                            <div className="mb-8 space-y-4">
                                 <div
                                     className="text-[14px] md:text-[15.5px] text-gray-700 dark:text-slate-200 leading-7 text-justify break-words whitespace-pre-wrap"
                                     dangerouslySetInnerHTML={{ __html: item.curriculum_descript }}
@@ -235,7 +236,7 @@ export default function Ima() {
 
                             {/* ---------- OUTCOME ---------- */}
                             <SectionHeading label={item.outcome} />
-                            <div className="mb-8 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6 space-y-4">
+                            <div className="mb-8 space-y-4">
                                 <div
                                     className="text-[14px] md:text-[15.5px] text-gray-700 dark:text-slate-200 leading-7 text-justify break-words whitespace-pre-wrap"
                                     dangerouslySetInnerHTML={{ __html: item.outcome_descript }}
@@ -313,7 +314,7 @@ export default function Ima() {
 
                             {/* ---------- DATE & TIME ---------- */}
                             <SectionHeading label={item.dayandtime} />
-                            <div className="mb-8 w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
+                            {/* <div className="mb-8 w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
                                 <div className="space-y-3">
                                     {item.dt.map((dtItem, dtIdx) => (
                                         dtIdx === 0 ? (
@@ -330,6 +331,16 @@ export default function Ima() {
                                         )
                                     ))}
                                 </div>
+                            </div> */}
+
+                            <div className="mb-8 max-w-2xl">
+                                {item.dt && item.dt.length > 0 && (
+                                    <ScheduleCard
+                                        title={t(item.dt[0]?.title)}
+                                        dayLabel="Mon"
+                                        sessions={item.dt.slice(1).map(item => t(item.title))}
+                                    />
+                                )}
                             </div>
 
                             {/* ---------- CERTIFICATE ---------- */}

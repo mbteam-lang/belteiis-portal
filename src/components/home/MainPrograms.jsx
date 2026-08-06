@@ -7,7 +7,7 @@ export default function MainPrograms() {
     return (
         <section className="max-w-7xl w-full mx-auto px-4 sm:px-6 py-12 relative z-10">
             <div className="flex flex-col items-center text-center gap-2 mb-10">
-                <span className="text-xs font-extrabold tracking-widest text-blue-500 dark:text-sky-400 uppercase bg-blue-50 dark:bg-sky-950/60 px-3.5 py-1 rounded-full border border-transparent dark:border-sky-800/40">
+                <span className="text-xs font-semibold tracking-widest text-blue-500 dark:text-sky-400 uppercase bg-blue-50 dark:bg-sky-950/60 px-3.5 py-1 rounded-full border border-transparent dark:border-sky-800/40">
                     MAIN PROGRAMS
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
@@ -28,13 +28,13 @@ export default function MainPrograms() {
                                     alt={prog.title}
                                     className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" 
                                 />
-                                <span className="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-blue-500 dark:bg-sky-600 text-white shadow-xs">
+                                <span className="absolute top-3 right-3 text-[11px] font-semibold px-2.5 py-1 rounded-full bg-blue-500 dark:bg-sky-600 text-white shadow-xs">
                                     {prog.badge}
                                 </span>
                             </div>
 
                             <div>
-                                <h3 className="text-lg font-bold text-slate-800 dark:text-slate-100 group-hover:text-blue-500 dark:group-hover:text-sky-400 transition-colors">
+                                <h3 className="text-lg font-semibold text-slate-800 dark:text-slate-100 group-hover:text-blue-500 dark:group-hover:text-sky-400 transition-colors">
                                     {prog.title}
                                 </h3>
                                 <p className="text-xs font-semibold text-blue-500 dark:text-sky-400 mb-1.5">
@@ -46,7 +46,7 @@ export default function MainPrograms() {
                             </div>
                         </div>
 
-                        <div className="px-5 py-3.5 bg-blue-50/50 dark:bg-sky-950/40 border-t border-blue-100 dark:border-slate-700/80 flex items-center justify-between text-xs font-bold text-blue-600 dark:text-sky-400 relative">
+                        <div className="px-5 py-3.5 bg-blue-50/50 dark:bg-sky-950/40 border-t border-blue-100 dark:border-slate-700/80 flex items-center justify-between text-xs font-semibold text-blue-600 dark:text-sky-400 relative">
                             <span>ចូលមើលកម្មវិធី</span>
                             <div className="w-7 h-7 rounded-full bg-white dark:bg-slate-800 shadow-xs flex items-center justify-center group-hover:translate-x-1 transition-transform border border-transparent dark:border-slate-700">
                                 <ChevronRight size={14} />
