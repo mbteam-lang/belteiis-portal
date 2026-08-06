@@ -32,6 +32,216 @@ html, body, #root, #defaultLayout, #guestLayout {
     min-height: 100vh;
     scroll-behavior: smooth;
     background-color:#F5F5F5;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ==========================================================================
+   Comprehensive Project-Wide Dark Mode Design System
+   ========================================================================== */
+
+html.dark, 
+html.dark body, 
+html.dark #root, 
+html.dark #defaultLayout, 
+html.dark #guestLayout,
+html.dark main,
+html.dark .bg-\[\#f8f8f8\],
+html.dark .bg-\[\#F8FAFC\] {
+    background-color: #0b1329 !important;
+    color: #f8fafc !important;
+}
+
+/* Headers, Navbars & Floating Controls */
+html.dark header,
+html.dark nav,
+html.dark .nav-bg,
+html.dark .header-bg {
+    background-color: #162038 !important;
+    border-color: #2a3756 !important;
+    color: #f8fafc !important;
+}
+
+/* Cards, White Containers, Panels & Modals */
+html.dark .bg-white,
+html.dark .bg-white\/80,
+html.dark .bg-white\/90,
+html.dark .bg-white\/95 {
+    background-color: #162038 !important;
+    color: #f8fafc !important;
+}
+
+html.dark .bg-gray-50, 
+html.dark .bg-slate-50, 
+html.dark .bg-sky-50,
+html.dark .bg-blue-50,
+html.dark .bg-blue-50\/50,
+html.dark .bg-amber-50,
+html.dark .bg-indigo-50 {
+    background-color: #111a30 !important;
+    color: #f1f5f9 !important;
+}
+
+html.dark .bg-gray-100, 
+html.dark .bg-slate-100,
+html.dark .bg-sky-100 {
+    background-color: #1e2d4a !important;
+    color: #f1f5f9 !important;
+}
+
+/* Gradients */
+html.dark .from-sky-50,
+html.dark .via-white,
+html.dark .to-blue-50 {
+    --tw-gradient-from: #111a30 var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: #162038 var(--tw-gradient-to-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), #162038, var(--tw-gradient-to) !important;
+}
+
+/* Text Colors */
+html.dark .text-gray-900,
+html.dark .text-gray-800, 
+html.dark .text-gray-700, 
+html.dark .text-gray-600, 
+html.dark .text-slate-900,
+html.dark .text-slate-800, 
+html.dark .text-slate-700,
+html.dark .text-slate-600 {
+    color: #e2e8f0 !important;
+}
+
+html.dark .text-slate-500,
+html.dark .text-gray-500 {
+    color: #94a3b8 !important;
+}
+
+html.dark .text-\[\#0181ca\], 
+html.dark .text-\[\#086BB6\], 
+html.dark .text-\[\#0086B5\], 
+html.dark .text-blue-800,
+html.dark .text-blue-700 {
+    color: #38bdf8 !important;
+}
+
+/* Borders & Dividers */
+html.dark .border, 
+html.dark .border-2, 
+html.dark .border-slate-100, 
+html.dark .border-slate-200, 
+html.dark .border-slate-300,
+html.dark .border-sky-100,
+html.dark .border-sky-200,
+html.dark .border-blue-100,
+html.dark .border-blue-200,
+html.dark .border-gray-100,
+html.dark .border-gray-200 {
+    border-color: #2a3756 !important;
+}
+
+/* Custom Element Backgrounds in Dark Mode */
+html.dark .bg-\[\#1F90FF\],
+html.dark .bg-blue-600,
+html.dark .bg-blue-500 {
+    background-color: #0369a1 !important;
+    color: #ffffff !important;
+}
+
+html.dark .bg-\[\#dddddd\],
+html.dark .bg-slate-200,
+html.dark .bg-gray-200 {
+    background-color: #2a3756 !important;
+    color: #f8fafc !important;
+}
+
+html.dark .bg-\[\#FDB913\] {
+    background-color: #92400e !important;
+    color: #fef3c7 !important;
+}
+
+html.dark .bg-\[\#BDD7EE\] {
+    background-color: #1e3a8a !important;
+    color: #e0f2fe !important;
+}
+
+html.dark .bg-\[\#FCE4D6\] {
+    background-color: #7c2d12 !important;
+    color: #ffedd5 !important;
+}
+
+html.dark .bg-\[\#D9E1F2\] {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+}
+
+html.dark .bg-sky-100, 
+html.dark .bg-blue-100, 
+html.dark .bg-indigo-100 {
+    background-color: #1e2d4a !important;
+    color: #38bdf8 !important;
+}
+
+/* Tables & Tuition Grid Components */
+html.dark table {
+    background-color: #162038 !important;
+    color: #f8fafc !important;
+}
+
+html.dark table thead th {
+    border-color: #2a3756 !important;
+}
+
+html.dark table tbody tr {
+    border-color: #2a3756 !important;
+}
+
+html.dark table tbody tr:nth-child(even),
+html.dark table tbody tr.even\:bg-\[\#CBD5EE\],
+html.dark table tbody tr.even\:bg-\[\#FABE77\],
+html.dark table tbody tr.even\:bg-\[\#a9ddf3\],
+html.dark table tbody tr.even\:bg-\[\#AADBEC\],
+html.dark table tbody tr.even\:bg-\[\#ECF3F9\],
+html.dark table tbody tr.even\:bg-red-200,
+html.dark table tbody tr.even\:bg-red-300,
+html.dark table tbody tr.even\:bg-pink-200 {
+    background-color: #1a2744 !important;
+    color: #f8fafc !important;
+}
+
+html.dark table tbody tr:nth-child(odd),
+html.dark table tbody tr.odd\:bg-gray-100,
+html.dark table tbody tr.odd\:bg-\[\#FFDFC8\],
+html.dark table tbody tr.odd\:bg-\[\#F1DBDE\] {
+    background-color: #111a30 !important;
+    color: #f8fafc !important;
+}
+
+html.dark table td {
+    border-color: #2a3756 !important;
+    color: #e2e8f0 !important;
+}
+
+/* Footers */
+html.dark footer,
+html.dark .footer-bg {
+    background-color: #080e1f !important;
+    border-color: #1e2d4a !important;
+    color: #cbd5e1 !important;
+}
+
+/* Hover States & Dynamic Interactive Elements */
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-gray-50:hover,
+html.dark .hover\:bg-sky-50:hover,
+html.dark .hover\:bg-indigo-50:hover {
+    background-color: #233152 !important;
+    color: #38bdf8 !important;
+}
+
+html.dark input, 
+html.dark select, 
+html.dark textarea {
+    background-color: #162038 !important;
+    border-color: #2a3756 !important;
+    color: #f8fafc !important;
 }
 
 :root {

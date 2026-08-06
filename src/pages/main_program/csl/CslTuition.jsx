@@ -7,223 +7,227 @@ export default function CslTuition() {
     const { t } = useTranslation();
     return (
         <section className='md:w-11/12 w-full m-auto md:px-5 px-0'>
-            <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center'>
-                <h1 className='text-white text-center font-bold'>{t('header.tuition_fee')} <br /> 学费</h1>
+            <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] dark:bg-[#0284c7] flex justify-center items-center rounded-t-lg sm:rounded-none shadow-md'>
+                <h1 className='text-white text-center font-extrabold text-base md:text-xl'>{t('header.tuition_fee')} <br /> 学费</h1>
             </div>
             {/* Preschool */}
-            <h1 className='text-[#086BB6] md:text-lg text-xs p-3'>{t('contents.sub_program.sub_csl_1')} <br /> 学前课程</h1>
-            <table className="table-auto border-collapse border">
-                <thead className="border">
-                    <tr>
-                        <th rowSpan="2" className="border-2 border-slate-300 text-center font-medium text-white bg-red-400 md:text-lg text-xs">{t('contents.tuitions.levels')} <br /> 标准等级</th>
-                        <th colSpan="3" className="border-2 border-slate-300 text-center font-medium text-white bg-red-400 md:text-lg text-xs">{t('header.tuition_fee')} <br /> 学费</th>
-                    </tr>
-                    <tr>
-                        <th className="border-2 border-slate-300 text-center font-medium text-white bg-red-400 md:text-lg text-xs">{t('contents.tuitions.3month')} <br /> 三个月</th>
-                        <th className="border-2 border-slate-300 text-center font-medium text-white bg-red-400 md:text-lg text-xs">{t('contents.tuitions.6month')} <br /> 六个月</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr className="even:bg-red-200 odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 1</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 140</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 260</td>
-                    </tr>
-                    <tr className="even:bg-red-200 odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 2</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 140</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 260</td>
-                    </tr>
-                    <tr className="even:bg-red-200 odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 3</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 140</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 260</td>
-                    </tr>
+            <h1 className='text-[#086BB6] dark:text-sky-300 md:text-xl text-base font-extrabold p-3'>{t('contents.sub_program.sub_csl_1')} <br /> 学前课程</h1>
+            <div className='overflow-x-auto w-full my-2 rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm'>
+                <table className="table-fixed border-collapse w-full min-w-[340px] bg-white dark:bg-[#1e293b]">
+                    <thead>
+                        <tr>
+                            <th rowSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-red-500 dark:bg-rose-700 w-28 sm:w-36 md:text-lg text-xs p-2.5 align-middle">{t('contents.tuitions.levels')} <br /> 标准等级</th>
+                            <th colSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-red-500 dark:bg-rose-700 md:text-lg text-xs p-2.5 align-middle">{t('header.tuition_fee')} <br /> 学费</th>
+                        </tr>
+                        <tr>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-red-500 dark:bg-rose-700 md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.3month')} <br /> 三个月</th>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-red-500 dark:bg-rose-700 md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.6month')} <br /> 六个月</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr className="even:bg-red-200 dark:even:bg-[#331a22] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Preschool 1</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 140</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 260</td>
+                        </tr>
+                        <tr className="even:bg-red-200 dark:even:bg-[#331a22] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Preschool 2</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 140</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 260</td>
+                        </tr>
+                        <tr className="even:bg-red-200 dark:even:bg-[#331a22] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Preschool 3</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 140</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 260</td>
+                        </tr>
 
-                    <tr className="even:bg-red-200 odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 4</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 150</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 280</td>
-                    </tr>
-                    <tr className="even:bg-red-200 odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 5</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 150</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 280</td>
-                    </tr>
-                    <tr className="even:bg-red-200 odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Preschool 6</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 150</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 280</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr className="even:bg-red-400 odd:bg-gray-100">
-                        <td colSpan="4" className=" md:p-3 p-2 border text-center font-medium text-white bg-red-400 md:w-16 md:text-lg text-xs">
-                            {t('contents.tuitions.foot_enrollment')}
+                        <tr className="even:bg-red-200 dark:even:bg-[#331a22] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Preschool 4</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 150</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 280</td>
+                        </tr>
+                        <tr className="even:bg-red-200 dark:even:bg-[#331a22] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Preschool 5</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 150</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 280</td>
+                        </tr>
+                        <tr className="even:bg-red-200 dark:even:bg-[#331a22] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Preschool 6</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 150</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 280</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr className="even:bg-red-200 dark:even:bg-[#331a22] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td colSpan="3" className="md:p-3 p-2 border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-red-500 dark:bg-rose-700 md:text-lg text-xs">
+                                {t('contents.tuitions.foot_enrollment')} 
+                                <br />
+                                每天都可以報名！
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            {/* Young Learners */}
+            <h1 className='text-[#086BB6] dark:text-sky-300 md:text-xl text-base font-extrabold p-3'>{t('contents.sub_program.sub_csl_2')} <br /> 少年班</h1>
+            <div className='overflow-x-auto w-full my-2 rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm'>
+                <table className="table-fixed border-collapse w-full min-w-[340px] bg-white dark:bg-[#1e293b]">
+                    <thead>
+                        <tr>
+                            <th rowSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0086B5] dark:bg-[#0284c7] w-28 sm:w-36 md:text-lg text-xs p-2.5 align-middle">{t('contents.tuitions.levels')} <br /> 标准等级</th>
+                            <th colSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs p-2.5 align-middle">{t('header.tuition_fee')} <br /> 学费</th>
+                        </tr>
+                        <tr>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.3month')} <br /> 三个月</th>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.6month')} <br /> 六个月</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr className="even:bg-[#a9ddf3] dark:even:bg-[#1a2d42] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 1</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 170</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 320</td>
+                        </tr>
+                        <tr className="even:bg-[#a9ddf3] dark:even:bg-[#1a2d42] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 2</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 170</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 320</td>
+                        </tr>
+                        <tr className="even:bg-[#a9ddf3] dark:even:bg-[#1a2d42] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 3</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 170</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 320</td>
+                        </tr>
+                        <tr className="even:bg-[#a9ddf3] dark:even:bg-[#1a2d42] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 4</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 180</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 340</td>
+                        </tr>
+                        <tr className="even:bg-[#a9ddf3] dark:even:bg-[#1a2d42] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 5</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 180</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 340</td>
+                        </tr>
+                        <tr className="even:bg-[#a9ddf3] dark:even:bg-[#1a2d42] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 6</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 180</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 340</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr className="even:bg-[#a9ddf3] dark:even:bg-[#1a2d42] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td colSpan="3" className="md:p-3 p-2 border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs">
+                                {t('contents.tuitions.foot_enrollment')}
+                                <br />
+                                每天都可以報名！
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            {/* Adults */}
+            <h1 className='text-[#086BB6] dark:text-sky-300 md:text-xl text-base font-extrabold p-3'>{t('contents.sub_program.sub_csl_3')} <br /> 青年班</h1>
+            <div className='overflow-x-auto w-full my-2 rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm'>
+                <table className="table-fixed border-collapse w-full min-w-[340px] bg-white dark:bg-[#1e293b]">
+                    <thead>
+                        <tr>
+                            <th rowSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0B3F70] dark:bg-[#0369a1] w-28 sm:w-36 md:text-lg text-xs p-2.5 align-middle">{t('contents.tuitions.levels')} <br /> 标准等级</th>
+                            <th colSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0B3F70] dark:bg-[#0369a1] md:text-lg text-xs p-2.5 align-middle">{t('header.tuition_fee')} <br /> 学费</th>
+                        </tr>
+                        <tr>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0B3F70] dark:bg-[#0369a1] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.3month')} <br /> 三个月</th>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#0B3F70] dark:bg-[#0369a1] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.6month')} <br /> 六个月</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr className="even:bg-[#CBD5EE] dark:even:bg-[#1e293b] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 7</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 195</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 370</td>
+                        </tr>
+                        <tr className="even:bg-[#CBD5EE] dark:even:bg-[#1e293b] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 8</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 195</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 370</td>
+                        </tr>
+                        <tr className="even:bg-[#CBD5EE] dark:even:bg-[#1e293b] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 9</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 195</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 370</td>
+                        </tr>
+                        <tr className="even:bg-[#CBD5EE] dark:even:bg-[#1e293b] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 10</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 205</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 390</td>
+                        </tr>
+                        <tr className="even:bg-[#CBD5EE] dark:even:bg-[#1e293b] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 11</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 205</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 390</td>
+                        </tr>
+                        <tr className="even:bg-[#CBD5EE] dark:even:bg-[#1e293b] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">Level 12</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 205</td>
+                            <td className="text-center border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold md:text-lg text-xs p-2.5 align-middle">$ 390</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr className="even:bg-[#0ca0d1] dark:even:bg-[#1e293b] odd:bg-gray-100 dark:odd:bg-[#0f172a]">
+                            <td colSpan="3" className="md:p-3 p-2 border border-slate-300 dark:border-slate-700 text-center font-bold text-white bg-[#3C94DB] dark:bg-[#0369a1] md:text-lg text-xs">
+                                {t('contents.tuitions.foot_enrollment')}
                             <br />
-                            每天都可以報名！
-                        </td>
-                    </tr>
-                </tfoot>
-            </table>
-
-            {/* Young */}
-            <h1 className='text-[#086BB6] md:text-lg text-xs p-3'>{t('contents.sub_program.sub_csl_2')}  <br /> 少年课程</h1>
-            <table className="table-auto border-collapse border">
-                <thead className="border">
-                    <tr>
-                        <th rowSpan="2" className="border-2 border-slate-300 text-center font-medium text-white bg-[#0ca0d1] md:text-lg text-xs">{t('contents.tuitions.levels')} <br /> 标准等级</th>
-                        <th colSpan="3" className="border-2 border-slate-300 text-center font-medium text-white bg-[#0ca0d1] md:text-lg text-xs">{t('header.tuition_fee')} <br /> 学费</th>
-
-                    </tr>
-                    <tr>
-                        <th className="border-2 border-slate-300 text-center font-medium text-white bg-[#0ca0d1] md:text-lg text-xs">{t('contents.tuitions.3month')} <br /> 三个月</th>
-                        <th className="border-2 border-slate-300 text-center font-medium text-white bg-[#0ca0d1] md:text-lg text-xs">{t('contents.tuitions.6month')} <br /> 六个月</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr className="even:bg-[#AADBEC] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 1</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 160</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 300</td>
-                    </tr>
-                    <tr className="even:bg-[#AADBEC] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 2</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 160</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 300</td>
-                    </tr>
-                    <tr className="even:bg-[#AADBEC] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 3</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 160</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 300</td>
-                    </tr>
-
-                    <tr className="even:bg-[#AADBEC] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 4</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 170</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 320</td>
-                    </tr>
-                    <tr className="even:bg-[#AADBEC] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 5</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 170</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 320</td>
-                    </tr>
-                    <tr className="even:bg-[#AADBEC] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 6</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 170</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 320</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr className="even:bg-[#0ca0d1] odd:bg-gray-100">
-                        <td colSpan="4" className=" md:p-3 p-2 border text-center font-medium text-white bg-[#0ca0d1] md:w-16 md:text-lg text-xs">
-                            {t('contents.tuitions.foot_enrollment')}
-                        <br />
-                            每天都可以報名！    
-                        </td>
-                    </tr>
-                </tfoot>
-            </table>
-
-            {/* Adult */}
-            <h1 className='text-[#086BB6] md:text-lg text-xs p-3'>{t('contents.sub_program.sub_csl_3')} <br /> 青年或成人课程</h1>
-            <table className="table-auto border-collapse border">
-                <thead className="border">
-                    <tr>
-                        <th rowSpan="2" className="border-2 border-slate-300 text-center font-medium text-white bg-[#3C94DB] md:text-lg text-xs">{t('contents.tuitions.levels')} <br /> 标准等级</th>
-                        <th colSpan="3" className="border-2 border-slate-300 text-center font-medium text-white bg-[#3C94DB] md:text-lg text-xs">{t('header.tuition_fee')} <br /> 学费</th>
-
-                    </tr>
-                    <tr>
-                        <th className="border-2 border-slate-300 text-center font-medium text-white bg-[#3C94DB] md:text-lg text-xs">{t('contents.tuitions.3month')} <br /> 三个月</th>
-                        <th className="border-2 border-slate-300 text-center font-medium text-white bg-[#3C94DB] md:text-lg text-xs">{t('contents.tuitions.6month')} <br /> 六个月</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr className="even:bg-[#ECF3F9] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 7</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 175</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 330</td>
-                    </tr>
-                    <tr className="even:bg-[#ECF3F9] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 8</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 175</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 330</td>
-                    </tr>
-                    <tr className="even:bg-[#ECF3F9] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 9</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 175</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 330</td>
-                    </tr>
-
-                    <tr className="even:bg-[#ECF3F9] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 10</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 180</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 340</td>
-                    </tr>
-                    <tr className="even:bg-[#ECF3F9] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 11</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 180</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 340</td>
-                    </tr>
-                    <tr className="even:bg-[#ECF3F9] odd:bg-gray-100">
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">Level 12</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 180</td>
-                        <td className="text-center border-2 border-slate-300  md:text-lg text-xs">$ 340</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr className="even:bg-[#0ca0d1] odd:bg-gray-100">
-                        <td colSpan="4" className=" md:p-3 p-2 border text-center font-medium text-white bg-[#3C94DB] md:w-16 md:text-lg text-xs">
-                            {t('contents.tuitions.foot_enrollment')}
-                        <br />
-                            每天都可以報名！    
-                        </td>
-                    </tr>
-                </tfoot>
-            </table>
+                                每天都可以報名！    
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
             {/* Date */}
-            <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] mt-5'>
-                <h1 className='text-white text-center font-bold'>{t('contents.sub_program.dayandtime')} 
+            <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] dark:bg-[#0284c7] mt-5 rounded-t-lg sm:rounded-none shadow-md'>
+                <h1 className='text-white text-center font-extrabold text-base md:text-xl'>{t('contents.sub_program.dayandtime')} 
                     <br /> 授课时间
                 </h1>
             </div> 
-            <table className="table-auto border-collapse border">
-                <thead>
-                    <tr>
-                        <th className="md:w-auto w-28 text-center bg-[#dddddd] border text-black font-normal md:text-lg text-sm">
-                            {t('contents.sub_program.dayandtime')} <br />授课时间</th>
-                        <th className="text-center bg-[#dddddd] border text-black font-normal md:text-lg text-sm">
-                            {t('contents.sub_program.term_title')} <br /> 每年学期 (四个学期)</th>
-                        <th className="md:w-auto w-28 text-center bg-[#dddddd] border text-black font-normal md:text-lg text-sm">
-                            {t('contents.tuitions.duration')} <br />期間</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td className=" border-2 text-wrap text-center md:text-lg text-xs -tracking-wide">
-                            {t('contents.sub_program.dt_mon_fri')}<br />周一至周五 
-                            <br /> 05:30 PM - 07:00 PM
-                        </td>
-                        <td className=" border-2 text-wrap text-center md:text-lg text-xs -tracking-wide">
-                            {t('contents.sub_program.term_csl_jan_july')}
-                            <br/> 
-                            {t('contents.sub_program.term_csl_july_jun')}
-                            <br /> 
-                            {t('contents.sub_program.term_csl_apr_oct')}
-                            <br /> 
-                            {t('contents.sub_program.term_csl_oct_apr')}
-                        </td>
-                        <td className=" border-2 text-wrap text-center md:text-lg text-xs -tracking-wide">
-                            1 Level  = 1 Term 
-                            <br/>
-                            = 6 Months
-                            <br/>
-                            = 195 Hours
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
+            <div className='overflow-x-auto w-full my-2 rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm'>
+                <table className="table-auto border-collapse w-full min-w-[320px] bg-white dark:bg-[#1e293b]">
+                    <thead>
+                        <tr>
+                            <th className="md:w-auto w-28 text-center bg-[#dddddd] dark:bg-[#334155] border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white font-bold md:text-lg text-sm p-2.5 align-middle">
+                                {t('contents.sub_program.dayandtime')} <br />授课时间</th>
+                            <th className="text-center bg-[#dddddd] dark:bg-[#334155] border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white font-bold md:text-lg text-sm p-2.5 align-middle">
+                                {t('contents.sub_program.term_title')} <br /> 每年学期 (四个学期)</th>
+                            <th className="md:w-auto w-28 text-center bg-[#dddddd] dark:bg-[#334155] border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white font-bold md:text-lg text-sm p-2.5 align-middle">
+                                {t('contents.tuitions.duration')} <br />期間</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr className="even:bg-gray-100 dark:even:bg-[#1e293b] odd:bg-white dark:odd:bg-[#0f172a]">
+                            <td className="border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-medium text-wrap text-center md:text-lg text-xs p-2.5 align-middle -tracking-wide">
+                                {t('contents.sub_program.dt_mon_fri')}<br />周一至周五 
+                                <br /> 05:30 PM - 07:00 PM
+                            </td>
+                            <td className="border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-medium text-wrap text-center md:text-lg text-xs p-2.5 align-middle -tracking-wide">
+                                {t('contents.sub_program.term_csl_jan_july')}
+                                <br/> 
+                                {t('contents.sub_program.term_csl_july_jun')}
+                                <br /> 
+                                {t('contents.sub_program.term_csl_apr_oct')}
+                                <br /> 
+                                {t('contents.sub_program.term_csl_oct_apr')}
+                            </td>
+                            <td className="border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-medium text-wrap text-center md:text-lg text-xs p-2.5 align-middle -tracking-wide">
+                                1 Level  = 1 Term 
+                                <br/>
+                                = 6 Months
+                                <br/>
+                                = 195 Hours
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
             <div className='h-5'></div>
         </section>
     )

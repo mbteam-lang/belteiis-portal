@@ -1,62 +1,45 @@
 import React from 'react';
-import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos';
-
-/**
- * Reusable CardList component for Program listing pages.
- * Pixel-perfect mobile styling with white thumbnail container, scaled typography, and circular arrow button.
- */
 export default function CardList({
     image,
     title,
     description,
     onClick,
-    color = "bg-[#5DC761]",
-    size = 'md', // Supported sizes: 'sm' | 'md' | 'lg'
     className = ''
 }) {
-    
-
     return (
         <div
             onClick={onClick}
-            style={{
-                // borderLeftColor: hexColor,
-                // borderLeftWidth: '5px',
-                borderLeftStyle: 'solid',
-                backgroundColor: 'white',
-            }}
-            className={`group mt-1 md:mt-4 flex items-center gap-2 md:gap-4 p-3  rounded-lg  cursor-pointer  ${className}`}
+            className={`group mt-1 md:mt-4 flex items-center gap-2 md:gap-4 rounded-xl border border-slate-200 bg-white p-3 text-left shadow-sm transition-all duration-200 cursor-pointer hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:shadow-slate-950/40 dark:hover:bg-slate-800 ${className}`}
+            
         >
             {/* Image Thumbnail Box */}
             {image && (
                 <div
-                    className="w-[85px] h-[85px] md:w-[100px] md:h-[100px] flex-shrink-0 rounded overflow-hidden  flex items-center justify-center  border border-gray-100"
+                    className="flex h-[85px] w-[85px] flex-shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-800/90 md:h-[100px] md:w-[100px]"
                 >
                     <img
                         src={image}
                         alt={typeof title === 'string' ? title : "Program Thumbnail"}
-                        className="w-full h-full object-contain rounded group-hover:scale-105 transition-transform duration-300"
+                        className="h-full w-full rounded object-contain transition-transform duration-300 group-hover:scale-105"
                     />
                 </div>
             )}
 
             {/* Content Area */}
-            <div className="flex-grow min-w-0 px-1 sm:px-2">
+            <div className="min-w-0 flex-grow px-1 sm:px-2">
                 <h3
-                    className="text-[#0180ca] font-semibold leading-snug font-[14px] sm:font-[16px] md:font-[18px] text-sm sm:text-base md:text-lg line-clamp-2"
+                    className="line-clamp-2 text-sm font-semibold leading-snug text-[#0180ca] transition-colors group-hover:text-blue-600 dark:text-sky-400 dark:group-hover:text-sky-300 sm:text-base md:text-lg"
                 >
                     {title}
                 </h3>
                 {description && (
                     <p
-                        className="line-clamp-2 text-[12px] md:text-[16px] text-[#1E293B] mt-1 sm:mt-2"
+                        className="mt-1 line-clamp-2 text-[12px] text-slate-700 dark:text-slate-300 sm:mt-2 md:text-[16px]"
                     >
                         {description}
                     </p>
                 )}
             </div>
-
-            
         </div>
     );
 }

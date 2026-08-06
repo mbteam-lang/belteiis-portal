@@ -11,7 +11,7 @@ export default function Home() {
     usePageTitle('សាលាប៊ែលធី អន្តរជាតិ', 'BELTEI International School');
 
     return (
-        <div className="min-h-screen w-full bg-[#F8FAFC] text-slate-800 relative flex flex-col justify-between selection:bg-blue-500 selection:text-white font-sans overflow-hidden">
+        <div className="min-h-screen w-full bg-[#F8FAFC] dark:bg-[#0b1329] text-slate-800 dark:text-slate-100 relative flex flex-col justify-between selection:bg-blue-500 selection:text-white font-sans overflow-hidden transition-colors duration-300">
             {/* HERO BANNER */}
             <HeroSection />
 
