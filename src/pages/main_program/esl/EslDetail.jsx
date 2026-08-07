@@ -69,7 +69,7 @@ export default function EslDetail() {
 
                                     {/* ---------- SUBJECT / TERMS TIMELINE ---------- */}
                                     <SectionHeading label={t(mainItem.term_title)} />
-                                    <div className="mb-8 w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
+                                    <div className="mb-8 w-full ">
                                         <div className="relative pl-5 md:pl-6 space-y-4 md:space-y-5 before:content-[''] before:absolute before:left-[11px] md:before:left-[15px] before:top-2 before:bottom-2 before:w-0.5 before:bg-sky-200 dark:before:bg-sky-800">
 
                                             <div className="absolute left-[11px] md:left-[15px] top-0 w-1.5 h-1.5 rounded-full bg-[#0181ca] dark:bg-sky-400 -translate-x-1/2"></div>

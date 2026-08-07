@@ -7,7 +7,7 @@ export default function Condition() {
     const { t } = useTranslation();
     return (
         <div>
-            <div className='priavcy mt-10 max-w-7xl w-11/12 m-auto text-[#333]'>
+            <div className='priavcy mt-10 max-w-7xl w-11/12 m-auto text-[#333] select-none'>
                 <div className='flex justify-center items-center md:text-2xl text-lg font-semibold'>
                     <h1>{t('contents.condition.js_title')}</h1>
                 </div>

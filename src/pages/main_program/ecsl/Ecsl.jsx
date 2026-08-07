@@ -13,7 +13,7 @@ export default function Ecsl() {
     const { t } = useTranslation();
 
     return (
-        <section className='max-w-7xl w-full m-auto md:px-5 px-0'>
+        <section className='max-w-7xl w-full m-auto md:px-5 px-0 select-none'>
             {/* <div className=" p-1 md:p-6 mb-6">
                 {ecslMenu.map((item, index) => (
                     <div className="space-y-2" key={index}>

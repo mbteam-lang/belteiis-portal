@@ -6,7 +6,7 @@ export default function imaTuition() {
     usePageTitle('កម្មវិធី អភិវឌ្ឍបញ្ញា IMA', 'Intelligent Mental-Arithmetic');
     const { t } = useTranslation();
     return (
-        <section className='max-w-7xl w-full m-auto md:px-5 px-0'>
+        <section className='max-w-7xl w-full m-auto md:px-5 px-0 select-none'>
             <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] dark:bg-[#0284c7] flex justify-center items-center rounded-t-lg sm:rounded-none shadow-md'>
                 <h1 className='text-white text-center font-semibold text-base md:text-xl'>{t('header.tuition_fee')}</h1>
             </div>

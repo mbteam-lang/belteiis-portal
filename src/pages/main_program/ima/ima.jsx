@@ -258,7 +258,7 @@ export default function Ima() {
                             <SectionHeading label={item.term} />
                             <div className="md:flex w-full gap-5 mb-8">
                                 {/* Group I */}
-                                <div className="w-full md:w-6/12 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6 mb-4 md:mb-0 space-y-4">
+                                <div className="w-full md:w-6/12  mb-4 md:mb-0 space-y-4">
                                     <div className="flex items-center gap-2 text-[#0181ca] dark:text-sky-400 pb-3 border-b border-sky-100 dark:border-slate-700 font-semibold text-base">
                                         <CalendarMonthIcon className="!w-5 !h-5 text-sky-500 dark:text-sky-400" />
                                         <span>{item.group_i}</span>
@@ -285,7 +285,7 @@ export default function Ima() {
                                 </div>
 
                                 {/* Group II */}
-                                <div className="w-full md:w-6/12 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6 space-y-4">
+                                <div className="w-full md:w-6/12  space-y-4">
                                     <div className="flex items-center gap-2 text-[#0181ca] dark:text-sky-400 pb-3 border-b border-sky-100 dark:border-slate-700 font-semibold text-base">
                                         <CalendarMonthIcon className="!w-5 !h-5 text-sky-500 dark:text-sky-400" />
                                         <span>{item.group_ii}</span>
@@ -314,7 +314,7 @@ export default function Ima() {
 
                             {/* ---------- DATE & TIME ---------- */}
                             <SectionHeading label={item.dayandtime} />
-                            {/* <div className="mb-8 w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
+                            {/* <div className="mb-8 w-full ">
                                 <div className="space-y-3">
                                     {item.dt.map((dtItem, dtIdx) => (
                                         dtIdx === 0 ? (

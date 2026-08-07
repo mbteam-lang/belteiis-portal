@@ -6,7 +6,7 @@ export default function CslTuition() {
     usePageTitle('ភាសាចិនទូទៅ', 'CSL Program');
     const { t } = useTranslation();
     return (
-        <section className='max-w-7xl w-full m-auto md:px-5 px-0'>
+        <section className='max-w-7xl w-full m-auto md:px-5 px-0 select-none'>
             <div className='md:w-full md:p-3 p-2 bg-[#1F90FF] dark:bg-[#0284c7] flex justify-center items-center rounded-t-lg sm:rounded-none shadow-md'>
                 <h1 className='text-white text-center font-semibold text-base md:text-xl'>
                     {t('header.tuition_fee')} <br /> 
@@ -90,12 +90,12 @@ export default function CslTuition() {
                 <table className="table-fixed border-collapse w-full min-w-[340px] bg-white dark:bg-[#1e293b]">
                     <thead>
                         <tr>
-                            <th rowSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] w-28 sm:w-36 md:text-lg text-xs p-2.5 align-middle">{t('contents.tuitions.levels')} <br /> 标准等级</th>
-                            <th colSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs p-2.5 align-middle">{t('header.tuition_fee')} <br /> 学费</th>
+                            <th rowSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] w-28 sm:w-36 md:text-lg text-xs p-2.5 align-middle">{t('contents.tuitions.levels')} <br /> <p className="font-simfang">​标准等级</p> </th>
+                            <th colSpan="2" className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs p-2.5 align-middle">{t('header.tuition_fee')} <br /><p className="font-simfang">学费</p> </th>
                         </tr>
                         <tr>
-                            <th className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.3month')} <br /> 三个月</th>
-                            <th className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.6month')} <br /> 六个月</th>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.3month')} <br /><p className="font-simfang">三个月</p> </th>
+                            <th className="border border-slate-300 dark:border-slate-700 text-center font-semibold text-white bg-[#0086B5] dark:bg-[#0284c7] md:text-lg text-xs w-1/2 p-2.5 align-middle">{t('contents.tuitions.6month')} <br /> <p className="font-simfang">六个月</p> </th>
                         </tr>
                     </thead>
                     <tbody>

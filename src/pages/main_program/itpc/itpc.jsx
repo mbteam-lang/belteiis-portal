@@ -58,7 +58,7 @@ export default function Test_Center() {
                             </div>
                         </div>
 
-                        <div className="px-1 md:px-5">
+                        <div className="px-1 md:px-5 ">
                             {/* ---------- DESCRIPTION ---------- */}
                             <div className="mb-8 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
                                 <div className="flex items-center gap-2 mb-3 text-[#0181ca] dark:text-sky-400">
@@ -73,7 +73,7 @@ export default function Test_Center() {
 
                             {/* ---------- TERMS TIMELINE ---------- */}
                             <SectionHeading label={item.term_title} />
-                            <div className="mb-8 w-full rounded-xl border border-slate-200 dark:border-slate-700/80 bg-gray-50 dark:bg-[#162038] p-4 shadow-xs md:p-6">
+                            <div className="mb-8 w-full ">
                                 <div className="relative pl-5 md:pl-6 space-y-4 md:space-y-5 before:content-[''] before:absolute before:left-[11px] md:before:left-[15px] before:top-2 before:bottom-2 before:w-0.5 before:bg-sky-200 dark:before:bg-sky-800">
                                     <div className="absolute left-[11px] md:left-[15px] top-0 w-1.5 h-1.5 rounded-full bg-[#0181ca] dark:bg-sky-400 -translate-x-1/2"></div>
                                     {item.terms.map((term, termIdx) => (

@@ -7,7 +7,7 @@ export default function GedTuition() {
     const { t } = useTranslation();
 
     return (
-        <section className='max-w-7xl w-full m-auto md:px-5 px-0 space-y-6'>
+        <section className='max-w-7xl w-full m-auto md:px-5 px-0 space-y-6 select-none'>
             {/* Main Header */}
             <div className='w-full md:p-3 p-2 bg-[#1F90FF] flex justify-center items-center rounded-sm'>
                 <h1 className='text-white text-center font-semibold text-base md:text-xl'>
