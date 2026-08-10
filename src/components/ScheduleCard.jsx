@@ -44,7 +44,7 @@ export default function ScheduleCard({
         
         if (session.color === 'amber' || type.includes('morning') || type.includes('ព្រឹក') || type.includes('上午')) {
             return {
-                dotBg: "bg-[#f59e0b] ring-white dark:ring-[#0b1329] shadow-[0_0_10px_rgba(245,158,11,0.5)]",
+                dotBg: "bg-[#f59e0b] ring-white dark:ring-[#17181A] shadow-[0_0_10px_rgba(245,158,11,0.5)]",
                 barBg: "bg-[#f59e0b]",
                 titleColor: "text-amber-600 dark:text-[#f59e0b]",
                 calTextColorLight: "#d97706",
@@ -54,7 +54,7 @@ export default function ScheduleCard({
         
         if (session.color === 'red' || type.includes('afternoon') || type.includes('រសៀល') || type.includes('下午')) {
             return {
-                dotBg: "bg-[#ef4444] ring-white dark:ring-[#0b1329] shadow-[0_0_10px_rgba(239,68,68,0.5)]",
+                dotBg: "bg-[#ef4444] ring-white dark:ring-[#17181A] shadow-[0_0_10px_rgba(239,68,68,0.5)]",
                 barBg: "bg-[#ef4444]",
                 titleColor: "text-red-600 dark:text-[#ef4444]",
                 calTextColorLight: "#dc2626",
@@ -64,7 +64,7 @@ export default function ScheduleCard({
 
         if (session.color === 'sky' || session.color === 'blue' || type.includes('evening') || type.includes('ល្ងាច') || type.includes('晚上')) {
             return {
-                dotBg: "bg-[#0284c7] dark:bg-[#38bdf8] ring-white dark:ring-[#0b1329] shadow-[0_0_10px_rgba(56,189,248,0.5)]",
+                dotBg: "bg-[#0284c7] dark:bg-[#38bdf8] ring-white dark:ring-[#17181A] shadow-[0_0_10px_rgba(56,189,248,0.5)]",
                 barBg: "bg-[#0284c7] dark:bg-[#38bdf8]",
                 titleColor: "text-[#0284c7] dark:text-[#38bdf8]",
                 calTextColorLight: "#0284c7",
@@ -73,9 +73,9 @@ export default function ScheduleCard({
         }
 
         const fallbacks = [
-            { dotBg: "bg-[#f59e0b] ring-white dark:ring-[#0b1329] shadow-[0_0_10px_rgba(245,158,11,0.5)]", barBg: "bg-[#f59e0b]", titleColor: "text-amber-600 dark:text-[#f59e0b]", calTextColorLight: "#d97706", calTextColorDark: "#f59e0b" },
-            { dotBg: "bg-[#ef4444] ring-white dark:ring-[#0b1329] shadow-[0_0_10px_rgba(239,68,68,0.5)]", barBg: "bg-[#ef4444]", titleColor: "text-red-600 dark:text-[#ef4444]", calTextColorLight: "#dc2626", calTextColorDark: "#ef4444" },
-            { dotBg: "bg-[#0284c7] dark:bg-[#38bdf8] ring-white dark:ring-[#0b1329] shadow-[0_0_10px_rgba(56,189,248,0.5)]", barBg: "bg-[#0284c7] dark:bg-[#38bdf8]", titleColor: "text-[#0284c7] dark:text-[#38bdf8]", calTextColorLight: "#0284c7", calTextColorDark: "#38bdf8" }
+            { dotBg: "bg-[#f59e0b] ring-white dark:ring-[#17181A] shadow-[0_0_10px_rgba(245,158,11,0.5)]", barBg: "bg-[#f59e0b]", titleColor: "text-amber-600 dark:text-[#f59e0b]", calTextColorLight: "#d97706", calTextColorDark: "#f59e0b" },
+            { dotBg: "bg-[#ef4444] ring-white dark:ring-[#17181A] shadow-[0_0_10px_rgba(239,68,68,0.5)]", barBg: "bg-[#ef4444]", titleColor: "text-red-600 dark:text-[#ef4444]", calTextColorLight: "#dc2626", calTextColorDark: "#ef4444" },
+            { dotBg: "bg-[#0284c7] dark:bg-[#38bdf8] ring-white dark:ring-[#17181A] shadow-[0_0_10px_rgba(56,189,248,0.5)]", barBg: "bg-[#0284c7] dark:bg-[#38bdf8]", titleColor: "text-[#0284c7] dark:text-[#38bdf8]", calTextColorLight: "#0284c7", calTextColorDark: "#38bdf8" }
         ];
         return fallbacks[index % fallbacks.length];
     };
@@ -108,7 +108,7 @@ export default function ScheduleCard({
                         return (
                             <div key={idx} className="relative flex items-center gap-3.5 md:gap-5 group">
                                 {/* Bullet Dot with Small Calendar Icon inside */}
-                                <div className={`relative z-10 w-7 h-7 md:w-8 md:h-8 rounded-full flex items-center justify-center flex-shrink-0 border-2 border-white dark:border-[#0b1329] ring-2 md:ring-4 ${theme.dotBg}`}>
+                                <div className={`relative z-10 w-7 h-7 md:w-8 md:h-8 rounded-full flex items-center justify-center flex-shrink-0 border-2 border-white dark:border-[#17181A] ring-2 md:ring-4 ${theme.dotBg}`}>
                                     <CalendarTodayIcon className="!w-3.5 !h-3.5 md:!w-4 md:!h-4 text-white" />
                                 </div>
                                 

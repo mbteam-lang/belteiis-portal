@@ -102,7 +102,7 @@ export default function App() {
     const isTuitionActive = mainProgramMenu.some(item => currentPath === item.tuition);
 
     return (
-        <div className="min-h-screen w-full bg-[#f8f8f8] dark:bg-[#0b1329] font-sans text-slate-700 dark:text-slate-200 flex flex-col justify-between p-2 lg:p-6 relative transition-colors duration-300">
+        <div className="min-h-screen w-full bg-[#f8f8f8] dark:bg-[#17181A] font-sans text-slate-700 dark:text-slate-200 flex flex-col justify-between p-2 lg:p-6 relative transition-colors duration-300">
 
             {/* Ambient Background Lights */}
             <div className="absolute top-20 left-10 w-32 h-32 bg-blue-300 dark:bg-blue-900 rounded-full blur-3xl opacity-20 dark:opacity-30 pointer-events-none" />
@@ -280,7 +280,7 @@ export default function App() {
             )}
 
             {/* Main Content Area */}
-            <main className="flex-1 w-full relative z-10">
+            <main className="flex-1 w-full relative z-10 dark:bg-[#17181A]">
                 <Outlet />
             </main>
         </div>
